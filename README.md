@@ -42,14 +42,13 @@
 | BOOT MANAGER      | *[systemd-boot]*                                  | *[booster] + [booster-um]*                                            |
 | DISPLAY MANAGER   | *[noctalia-greeter]*                              | *[noctalia]*                                                          |
 | DE / WM           | *[niri] \| ~~[hyprland]~~*                        | *[xdg-utils]*                                                         |
-| WALLPAPER SETTER  | *[noctalia]*                                      | *[gslapper] \| ~~[mpvpaper]~~*                                        |
+| DESKTOP SHELL     | *[noctalia] \| [zsh] \| [bash] \| [git]*          | *[starship] \| [oh-my-zsh] \| [oh-my-bash] \| [oh-my-git] \| [yadm]*  |
 | QT                | *[qt6ct] \| [qt5ct]*                              | *[qt6gtk2] \| [qt5gtk2]*                                              |
 | GTK               | *[nwg-displays] \| [nwg-look]*                    | *[flat-remix-gtk] \| [flat-remix] \| [blackarch-config-cursor]*       |
 | AUDIO             | *[pwvucontrol]*                                   | *[pipewire] \| [wireplumber] \| [helvum]*                             |
-| SHELL             | *[noctalia] \| [git] \| [bash] \| [zsh]*          | *[yadm] \| [oh-my-git] \| [oh-my-bash] \| [oh-my-zsh] \| [starship]*  |
 | PACKAGE MANAGER   | *[pacman] \| [flatpak]*                           | *[paru]*                                                              |
-| FONT              | *[sony-sketch-ef-font] \| [otf-nothing-font-git]* | —                                                                     |
-| TERMINAL          | *[ghostty]*                                       | *[noctalia]*                                                          |
+| FONT              | *[sony-sketch-ef-font] \| [otf-nothing-font-git]* | -                                                                     |
+| TERMINAL          | *[ghostty]*                                       | -                                                                     |
 | FILE MANAGER      | *[yazi] \| [nemo]*                                | *[vscodium] \| [helix]*                                               |
 | MEDIA             | *[obs-studio] \| [recway] \| [flameshot]*         | *[imv] \| [mpv] \| [cava]*                                            |
 
