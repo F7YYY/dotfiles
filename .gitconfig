@@ -10,7 +10,7 @@
 [user]
 	name = F7YYY
 	email = 38305613+F7YYY@users.noreply.github.com
-	signingkey = /home/snakeye/.ssh/id_ed25519
+	#signingkey = $HOME/.ssh/id_ed25519
 [core]
 	editor = nvim
 	whitespace = fix,-indent-with-non-tab,trailing-space,cr-at-eol
@@ -54,7 +54,7 @@
 [sequence]
 	editor = $EDITOR
 [commit]
-	gpgsign = true
+	gpgsign = false
 [gitflow "prefix"]
 	versiontag = v
 [rerere]

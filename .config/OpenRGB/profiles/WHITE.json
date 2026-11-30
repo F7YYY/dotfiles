@@ -432,7 +432,7 @@
                     "name": "Infinity Mirror LED"
                 }
             ],
-            "location": "I2C: NVIDIA i2c adapter 1 at 1:00.0\n (/dev/i2c-4), address 0x4B",
+            "location": "I2C: NVIDIA i2c adapter 1 at 1:00.0\n (/dev/i2c-9), address 0x4B",
             "modes": [
                 {
                     "brightness": 100,
@@ -661,6 +661,4975 @@
                     },
                     "name": "Infinity Mirror",
                     "type": 0
+                }
+            ]
+        },
+        {
+            "active_mode": 0,
+            "colors": [
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+            ],
+            "configuration": null,
+            "description": "ASUS Aura USB Mainboard Device",
+            "display_name": "",
+            "flags": 1,
+            "leds": [
+                {
+                    "name": "Addressable RGB Header 1, LED 1"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 2"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 3"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 4"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 5"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 6"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 7"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 8"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 9"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 10"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 11"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 12"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 13"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 14"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 15"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 16"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 17"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 18"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 19"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 20"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 21"
+                },
+                {
+                    "name": "Addressable RGB Header 1, LED 22"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 1"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 2"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 3"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 4"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 5"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 6"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 7"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 8"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 9"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 10"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 11"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 12"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 13"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 14"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 15"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 16"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 17"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 18"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 19"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 20"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 21"
+                },
+                {
+                    "name": "Addressable RGB Header 2, LED 22"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 1"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 2"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 3"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 4"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 5"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 6"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 7"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 8"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 9"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 10"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 11"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 12"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 13"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 14"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 15"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 16"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 17"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 18"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 19"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 20"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 21"
+                },
+                {
+                    "name": "Addressable RGB Header 3, LED 22"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 1"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 2"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 3"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 4"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 5"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 6"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 7"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 8"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 9"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 10"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 11"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 12"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 13"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 14"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 15"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 16"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 17"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 18"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 19"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 20"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 21"
+                },
+                {
+                    "name": "Addressable RGB Header 4, LED 22"
+                }
+            ],
+            "location": "HID: /dev/hidraw8",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Off",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        0
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 320,
+                    "name": "Static",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        0
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 320,
+                    "name": "Breathing",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        0
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 320,
+                    "name": "Flashing",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Spectrum Cycle",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Rainbow",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        0
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 320,
+                    "name": "Chase Fade",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        0
+                    ],
+                    "colors_max": 1,
+                    "colors_min": 1,
+                    "direction": 0,
+                    "flags": 320,
+                    "name": "Chase",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Spectrum Cycle Breathing",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Spectrum Cycle Chase Fade",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Spectrum Cycle Chase",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Spectrum Cycle Wave",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Chase Rainbow Pulse",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Random Flicker",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Gentle Transition",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Wave Propagation",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Wave Propagation Pause",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 256,
+                    "name": "Red Pulse",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                }
+            ],
+            "name": "ASUS ROG STRIX X870E-E GAMING WIFI7 R2",
+            "serial": "9876543210",
+            "type": 0,
+            "vendor": "ASUS",
+            "version": "AULA3-AR60-0112",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 4158,
+                    "leds_count": 22,
+                    "leds_max": 500,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Addressable RGB Header 1",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4158,
+                    "leds_count": 22,
+                    "leds_max": 500,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Addressable RGB Header 2",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4158,
+                    "leds_count": 22,
+                    "leds_max": 500,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Addressable RGB Header 3",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4158,
+                    "leds_count": 22,
+                    "leds_max": 500,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Addressable RGB Header 4",
+                    "type": 1
+                }
+            ]
+        },
+        {
+            "active_mode": 0,
+            "colors": [
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+            ],
+            "description": "Lian Li Universal Screen Device",
+            "display_name": "",
+            "flags": 1,
+            "leds": [
+                {
+                    "name": "Screen Lighting LED 0"
+                },
+                {
+                    "name": "Screen Lighting LED 1"
+                },
+                {
+                    "name": "Screen Lighting LED 2"
+                },
+                {
+                    "name": "Screen Lighting LED 3"
+                },
+                {
+                    "name": "Screen Lighting LED 4"
+                },
+                {
+                    "name": "Screen Lighting LED 5"
+                },
+                {
+                    "name": "Screen Lighting LED 6"
+                },
+                {
+                    "name": "Screen Lighting LED 7"
+                },
+                {
+                    "name": "Screen Lighting LED 8"
+                },
+                {
+                    "name": "Screen Lighting LED 9"
+                },
+                {
+                    "name": "Screen Lighting LED 10"
+                },
+                {
+                    "name": "Screen Lighting LED 11"
+                },
+                {
+                    "name": "Screen Lighting LED 12"
+                },
+                {
+                    "name": "Screen Lighting LED 13"
+                },
+                {
+                    "name": "Screen Lighting LED 14"
+                },
+                {
+                    "name": "Screen Lighting LED 15"
+                },
+                {
+                    "name": "Screen Lighting LED 16"
+                },
+                {
+                    "name": "Screen Lighting LED 17"
+                },
+                {
+                    "name": "Screen Lighting LED 18"
+                },
+                {
+                    "name": "Screen Lighting LED 19"
+                },
+                {
+                    "name": "Screen Lighting LED 20"
+                },
+                {
+                    "name": "Screen Lighting LED 21"
+                },
+                {
+                    "name": "Screen Lighting LED 22"
+                },
+                {
+                    "name": "Screen Lighting LED 23"
+                },
+                {
+                    "name": "Screen Lighting LED 24"
+                },
+                {
+                    "name": "Screen Lighting LED 25"
+                },
+                {
+                    "name": "Screen Lighting LED 26"
+                },
+                {
+                    "name": "Screen Lighting LED 27"
+                },
+                {
+                    "name": "Screen Lighting LED 28"
+                },
+                {
+                    "name": "Screen Lighting LED 29"
+                },
+                {
+                    "name": "Screen Lighting LED 30"
+                },
+                {
+                    "name": "Screen Lighting LED 31"
+                },
+                {
+                    "name": "Screen Lighting LED 32"
+                },
+                {
+                    "name": "Screen Lighting LED 33"
+                },
+                {
+                    "name": "Screen Lighting LED 34"
+                },
+                {
+                    "name": "Screen Lighting LED 35"
+                },
+                {
+                    "name": "Screen Lighting LED 36"
+                },
+                {
+                    "name": "Screen Lighting LED 37"
+                },
+                {
+                    "name": "Screen Lighting LED 38"
+                },
+                {
+                    "name": "Screen Lighting LED 39"
+                },
+                {
+                    "name": "Screen Lighting LED 40"
+                },
+                {
+                    "name": "Screen Lighting LED 41"
+                },
+                {
+                    "name": "Screen Lighting LED 42"
+                },
+                {
+                    "name": "Screen Lighting LED 43"
+                },
+                {
+                    "name": "Screen Lighting LED 44"
+                },
+                {
+                    "name": "Screen Lighting LED 45"
+                },
+                {
+                    "name": "Screen Lighting LED 46"
+                },
+                {
+                    "name": "Screen Lighting LED 47"
+                },
+                {
+                    "name": "Screen Lighting LED 48"
+                },
+                {
+                    "name": "Screen Lighting LED 49"
+                },
+                {
+                    "name": "Screen Lighting LED 50"
+                },
+                {
+                    "name": "Screen Lighting LED 51"
+                },
+                {
+                    "name": "Screen Lighting LED 52"
+                },
+                {
+                    "name": "Screen Lighting LED 53"
+                },
+                {
+                    "name": "Screen Lighting LED 54"
+                },
+                {
+                    "name": "Screen Lighting LED 55"
+                },
+                {
+                    "name": "Screen Lighting LED 56"
+                },
+                {
+                    "name": "Screen Lighting LED 57"
+                },
+                {
+                    "name": "Screen Lighting LED 58"
+                },
+                {
+                    "name": "Screen Lighting LED 59"
+                }
+            ],
+            "location": "USB: 0416:8050",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 0,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                }
+            ],
+            "name": "Lian Li Universal Screen",
+            "serial": "",
+            "type": 20,
+            "vendor": "Lian Li",
+            "version": "",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 60,
+                    "leds_max": 60,
+                    "leds_min": 60,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Screen Lighting",
+                    "type": 1
+                }
+            ]
+        },
+        {
+            "active_mode": 0,
+            "colors": [
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+            ],
+            "description": "Lian Li Universal Screen 8.8\" LED Ring RGB Controller",
+            "display_name": "",
+            "flags": 2,
+            "leds": [
+                {
+                    "name": "Ring LED 0"
+                },
+                {
+                    "name": "Ring LED 1"
+                },
+                {
+                    "name": "Ring LED 2"
+                },
+                {
+                    "name": "Ring LED 3"
+                },
+                {
+                    "name": "Ring LED 4"
+                },
+                {
+                    "name": "Ring LED 5"
+                },
+                {
+                    "name": "Ring LED 6"
+                },
+                {
+                    "name": "Ring LED 7"
+                },
+                {
+                    "name": "Ring LED 8"
+                },
+                {
+                    "name": "Ring LED 9"
+                },
+                {
+                    "name": "Ring LED 10"
+                },
+                {
+                    "name": "Ring LED 11"
+                },
+                {
+                    "name": "Ring LED 12"
+                },
+                {
+                    "name": "Ring LED 13"
+                },
+                {
+                    "name": "Ring LED 14"
+                },
+                {
+                    "name": "Ring LED 15"
+                },
+                {
+                    "name": "Ring LED 16"
+                },
+                {
+                    "name": "Ring LED 17"
+                },
+                {
+                    "name": "Ring LED 18"
+                },
+                {
+                    "name": "Ring LED 19"
+                },
+                {
+                    "name": "Ring LED 20"
+                },
+                {
+                    "name": "Ring LED 21"
+                },
+                {
+                    "name": "Ring LED 22"
+                },
+                {
+                    "name": "Ring LED 23"
+                },
+                {
+                    "name": "Ring LED 24"
+                },
+                {
+                    "name": "Ring LED 25"
+                },
+                {
+                    "name": "Ring LED 26"
+                },
+                {
+                    "name": "Ring LED 27"
+                },
+                {
+                    "name": "Ring LED 28"
+                },
+                {
+                    "name": "Ring LED 29"
+                },
+                {
+                    "name": "Ring LED 30"
+                },
+                {
+                    "name": "Ring LED 31"
+                },
+                {
+                    "name": "Ring LED 32"
+                },
+                {
+                    "name": "Ring LED 33"
+                },
+                {
+                    "name": "Ring LED 34"
+                },
+                {
+                    "name": "Ring LED 35"
+                },
+                {
+                    "name": "Ring LED 36"
+                },
+                {
+                    "name": "Ring LED 37"
+                },
+                {
+                    "name": "Ring LED 38"
+                },
+                {
+                    "name": "Ring LED 39"
+                },
+                {
+                    "name": "Ring LED 40"
+                },
+                {
+                    "name": "Ring LED 41"
+                },
+                {
+                    "name": "Ring LED 42"
+                },
+                {
+                    "name": "Ring LED 43"
+                },
+                {
+                    "name": "Ring LED 44"
+                },
+                {
+                    "name": "Ring LED 45"
+                },
+                {
+                    "name": "Ring LED 46"
+                },
+                {
+                    "name": "Ring LED 47"
+                },
+                {
+                    "name": "Ring LED 48"
+                },
+                {
+                    "name": "Ring LED 49"
+                },
+                {
+                    "name": "Ring LED 50"
+                },
+                {
+                    "name": "Ring LED 51"
+                },
+                {
+                    "name": "Ring LED 52"
+                },
+                {
+                    "name": "Ring LED 53"
+                },
+                {
+                    "name": "Ring LED 54"
+                },
+                {
+                    "name": "Ring LED 55"
+                },
+                {
+                    "name": "Ring LED 56"
+                },
+                {
+                    "name": "Ring LED 57"
+                },
+                {
+                    "name": "Ring LED 58"
+                },
+                {
+                    "name": "Ring LED 59"
+                }
+            ],
+            "location": "HID: hid:0416:8050:8-7.6.3",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Rainbow",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Wave",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Breathing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Rainbow Morph",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Paint",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Runway",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Tide",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Blow Up",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Snooker",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Mixing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Ping Pong",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Bullet Stack",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Twinkle",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "River",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Hourglass",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Electric Current",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Rainbow Wave",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Nebula",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Nebula (Random)",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Cinder",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Cinder (Random)",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Pulsar",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Pulsar (Random)",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                }
+            ],
+            "name": "Universal Screen 8.8\" LED Ring",
+            "serial": "hid:0416:8050:8-7.6.3",
+            "type": 4,
+            "vendor": "Lian Li",
+            "version": "1.0",
+            "zones": [
+                {
+                    "active_mode": -1,
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 60,
+                    "leds_max": 60,
+                    "leds_min": 60,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "modes": [
+                        {
+                            "brightness": 0,
+                            "brightness_max": 4,
+                            "brightness_min": 0,
+                            "color_mode": 1,
+                            "colors_max": 0,
+                            "colors_min": 0,
+                            "direction": 0,
+                            "flags": 32,
+                            "name": "Direct",
+                            "speed": 0,
+                            "speed_max": 4,
+                            "speed_min": 0
+                        }
+                    ],
+                    "name": "Ring",
+                    "type": 1
+                }
+            ]
+        },
+        {
+            "active_mode": 0,
+            "colors": [
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+            ],
+            "description": "Lian Li UNI FAN SL-INF Wireless RGB Controller",
+            "display_name": "",
+            "flags": 2,
+            "leds": [
+                {
+                    "name": "Fan 1 LED 0"
+                },
+                {
+                    "name": "Fan 1 LED 1"
+                },
+                {
+                    "name": "Fan 1 LED 2"
+                },
+                {
+                    "name": "Fan 1 LED 3"
+                },
+                {
+                    "name": "Fan 1 LED 4"
+                },
+                {
+                    "name": "Fan 1 LED 5"
+                },
+                {
+                    "name": "Fan 1 LED 6"
+                },
+                {
+                    "name": "Fan 1 LED 7"
+                },
+                {
+                    "name": "Fan 1 LED 8"
+                },
+                {
+                    "name": "Fan 1 LED 9"
+                },
+                {
+                    "name": "Fan 1 LED 10"
+                },
+                {
+                    "name": "Fan 1 LED 11"
+                },
+                {
+                    "name": "Fan 1 LED 12"
+                },
+                {
+                    "name": "Fan 1 LED 13"
+                },
+                {
+                    "name": "Fan 1 LED 14"
+                },
+                {
+                    "name": "Fan 1 LED 15"
+                },
+                {
+                    "name": "Fan 1 LED 16"
+                },
+                {
+                    "name": "Fan 1 LED 17"
+                },
+                {
+                    "name": "Fan 1 LED 18"
+                },
+                {
+                    "name": "Fan 1 LED 19"
+                },
+                {
+                    "name": "Fan 1 LED 20"
+                },
+                {
+                    "name": "Fan 1 LED 21"
+                },
+                {
+                    "name": "Fan 1 LED 22"
+                },
+                {
+                    "name": "Fan 1 LED 23"
+                },
+                {
+                    "name": "Fan 1 LED 24"
+                },
+                {
+                    "name": "Fan 1 LED 25"
+                },
+                {
+                    "name": "Fan 1 LED 26"
+                },
+                {
+                    "name": "Fan 1 LED 27"
+                },
+                {
+                    "name": "Fan 1 LED 28"
+                },
+                {
+                    "name": "Fan 1 LED 29"
+                },
+                {
+                    "name": "Fan 1 LED 30"
+                },
+                {
+                    "name": "Fan 1 LED 31"
+                },
+                {
+                    "name": "Fan 1 LED 32"
+                },
+                {
+                    "name": "Fan 1 LED 33"
+                },
+                {
+                    "name": "Fan 1 LED 34"
+                },
+                {
+                    "name": "Fan 1 LED 35"
+                },
+                {
+                    "name": "Fan 1 LED 36"
+                },
+                {
+                    "name": "Fan 1 LED 37"
+                },
+                {
+                    "name": "Fan 1 LED 38"
+                },
+                {
+                    "name": "Fan 1 LED 39"
+                },
+                {
+                    "name": "Fan 1 LED 40"
+                },
+                {
+                    "name": "Fan 1 LED 41"
+                },
+                {
+                    "name": "Fan 1 LED 42"
+                },
+                {
+                    "name": "Fan 1 LED 43"
+                },
+                {
+                    "name": "Fan 2 LED 0"
+                },
+                {
+                    "name": "Fan 2 LED 1"
+                },
+                {
+                    "name": "Fan 2 LED 2"
+                },
+                {
+                    "name": "Fan 2 LED 3"
+                },
+                {
+                    "name": "Fan 2 LED 4"
+                },
+                {
+                    "name": "Fan 2 LED 5"
+                },
+                {
+                    "name": "Fan 2 LED 6"
+                },
+                {
+                    "name": "Fan 2 LED 7"
+                },
+                {
+                    "name": "Fan 2 LED 8"
+                },
+                {
+                    "name": "Fan 2 LED 9"
+                },
+                {
+                    "name": "Fan 2 LED 10"
+                },
+                {
+                    "name": "Fan 2 LED 11"
+                },
+                {
+                    "name": "Fan 2 LED 12"
+                },
+                {
+                    "name": "Fan 2 LED 13"
+                },
+                {
+                    "name": "Fan 2 LED 14"
+                },
+                {
+                    "name": "Fan 2 LED 15"
+                },
+                {
+                    "name": "Fan 2 LED 16"
+                },
+                {
+                    "name": "Fan 2 LED 17"
+                },
+                {
+                    "name": "Fan 2 LED 18"
+                },
+                {
+                    "name": "Fan 2 LED 19"
+                },
+                {
+                    "name": "Fan 2 LED 20"
+                },
+                {
+                    "name": "Fan 2 LED 21"
+                },
+                {
+                    "name": "Fan 2 LED 22"
+                },
+                {
+                    "name": "Fan 2 LED 23"
+                },
+                {
+                    "name": "Fan 2 LED 24"
+                },
+                {
+                    "name": "Fan 2 LED 25"
+                },
+                {
+                    "name": "Fan 2 LED 26"
+                },
+                {
+                    "name": "Fan 2 LED 27"
+                },
+                {
+                    "name": "Fan 2 LED 28"
+                },
+                {
+                    "name": "Fan 2 LED 29"
+                },
+                {
+                    "name": "Fan 2 LED 30"
+                },
+                {
+                    "name": "Fan 2 LED 31"
+                },
+                {
+                    "name": "Fan 2 LED 32"
+                },
+                {
+                    "name": "Fan 2 LED 33"
+                },
+                {
+                    "name": "Fan 2 LED 34"
+                },
+                {
+                    "name": "Fan 2 LED 35"
+                },
+                {
+                    "name": "Fan 2 LED 36"
+                },
+                {
+                    "name": "Fan 2 LED 37"
+                },
+                {
+                    "name": "Fan 2 LED 38"
+                },
+                {
+                    "name": "Fan 2 LED 39"
+                },
+                {
+                    "name": "Fan 2 LED 40"
+                },
+                {
+                    "name": "Fan 2 LED 41"
+                },
+                {
+                    "name": "Fan 2 LED 42"
+                },
+                {
+                    "name": "Fan 2 LED 43"
+                },
+                {
+                    "name": "Fan 3 LED 0"
+                },
+                {
+                    "name": "Fan 3 LED 1"
+                },
+                {
+                    "name": "Fan 3 LED 2"
+                },
+                {
+                    "name": "Fan 3 LED 3"
+                },
+                {
+                    "name": "Fan 3 LED 4"
+                },
+                {
+                    "name": "Fan 3 LED 5"
+                },
+                {
+                    "name": "Fan 3 LED 6"
+                },
+                {
+                    "name": "Fan 3 LED 7"
+                },
+                {
+                    "name": "Fan 3 LED 8"
+                },
+                {
+                    "name": "Fan 3 LED 9"
+                },
+                {
+                    "name": "Fan 3 LED 10"
+                },
+                {
+                    "name": "Fan 3 LED 11"
+                },
+                {
+                    "name": "Fan 3 LED 12"
+                },
+                {
+                    "name": "Fan 3 LED 13"
+                },
+                {
+                    "name": "Fan 3 LED 14"
+                },
+                {
+                    "name": "Fan 3 LED 15"
+                },
+                {
+                    "name": "Fan 3 LED 16"
+                },
+                {
+                    "name": "Fan 3 LED 17"
+                },
+                {
+                    "name": "Fan 3 LED 18"
+                },
+                {
+                    "name": "Fan 3 LED 19"
+                },
+                {
+                    "name": "Fan 3 LED 20"
+                },
+                {
+                    "name": "Fan 3 LED 21"
+                },
+                {
+                    "name": "Fan 3 LED 22"
+                },
+                {
+                    "name": "Fan 3 LED 23"
+                },
+                {
+                    "name": "Fan 3 LED 24"
+                },
+                {
+                    "name": "Fan 3 LED 25"
+                },
+                {
+                    "name": "Fan 3 LED 26"
+                },
+                {
+                    "name": "Fan 3 LED 27"
+                },
+                {
+                    "name": "Fan 3 LED 28"
+                },
+                {
+                    "name": "Fan 3 LED 29"
+                },
+                {
+                    "name": "Fan 3 LED 30"
+                },
+                {
+                    "name": "Fan 3 LED 31"
+                },
+                {
+                    "name": "Fan 3 LED 32"
+                },
+                {
+                    "name": "Fan 3 LED 33"
+                },
+                {
+                    "name": "Fan 3 LED 34"
+                },
+                {
+                    "name": "Fan 3 LED 35"
+                },
+                {
+                    "name": "Fan 3 LED 36"
+                },
+                {
+                    "name": "Fan 3 LED 37"
+                },
+                {
+                    "name": "Fan 3 LED 38"
+                },
+                {
+                    "name": "Fan 3 LED 39"
+                },
+                {
+                    "name": "Fan 3 LED 40"
+                },
+                {
+                    "name": "Fan 3 LED 41"
+                },
+                {
+                    "name": "Fan 3 LED 42"
+                },
+                {
+                    "name": "Fan 3 LED 43"
+                }
+            ],
+            "location": "HID: wireless:2d:7c:71:e5:66:e1",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Rainbow",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Rainbow Morph",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Breathing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Runway",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Twinkle",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Tai Chi",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Mop Up",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Rainbow",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Warning",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Voice",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Mixing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Tide",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Scan",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Door",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Heart Beat",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Heart Beat Runway",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Disco",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Electric Current",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Reflect",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Gradient Ribbon",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Wing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Drumming",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Boomerang",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Candy Box",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Color Cycle",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Colorful Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Lottery",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Double Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Contest",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Mix",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Return Arc",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Double Arc",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                }
+            ],
+            "name": "UNI FAN SL-INF Wireless",
+            "serial": "wireless:2d:7c:71:e5:66:e1",
+            "type": 4,
+            "vendor": "Lian Li",
+            "version": "1.0",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 44,
+                    "leds_max": 44,
+                    "leds_min": 44,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Fan 1",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 44,
+                    "leds_max": 44,
+                    "leds_min": 44,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Fan 2",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 44,
+                    "leds_max": 44,
+                    "leds_min": 44,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Fan 3",
+                    "type": 1
+                }
+            ]
+        },
+        {
+            "active_mode": 0,
+            "colors": [
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+            ],
+            "description": "Lian Li UNI FAN SL-INF Wireless RGB Controller",
+            "display_name": "",
+            "flags": 2,
+            "leds": [
+                {
+                    "name": "Fan 1 LED 0"
+                },
+                {
+                    "name": "Fan 1 LED 1"
+                },
+                {
+                    "name": "Fan 1 LED 2"
+                },
+                {
+                    "name": "Fan 1 LED 3"
+                },
+                {
+                    "name": "Fan 1 LED 4"
+                },
+                {
+                    "name": "Fan 1 LED 5"
+                },
+                {
+                    "name": "Fan 1 LED 6"
+                },
+                {
+                    "name": "Fan 1 LED 7"
+                },
+                {
+                    "name": "Fan 1 LED 8"
+                },
+                {
+                    "name": "Fan 1 LED 9"
+                },
+                {
+                    "name": "Fan 1 LED 10"
+                },
+                {
+                    "name": "Fan 1 LED 11"
+                },
+                {
+                    "name": "Fan 1 LED 12"
+                },
+                {
+                    "name": "Fan 1 LED 13"
+                },
+                {
+                    "name": "Fan 1 LED 14"
+                },
+                {
+                    "name": "Fan 1 LED 15"
+                },
+                {
+                    "name": "Fan 1 LED 16"
+                },
+                {
+                    "name": "Fan 1 LED 17"
+                },
+                {
+                    "name": "Fan 1 LED 18"
+                },
+                {
+                    "name": "Fan 1 LED 19"
+                },
+                {
+                    "name": "Fan 1 LED 20"
+                },
+                {
+                    "name": "Fan 1 LED 21"
+                },
+                {
+                    "name": "Fan 1 LED 22"
+                },
+                {
+                    "name": "Fan 1 LED 23"
+                },
+                {
+                    "name": "Fan 1 LED 24"
+                },
+                {
+                    "name": "Fan 1 LED 25"
+                },
+                {
+                    "name": "Fan 1 LED 26"
+                },
+                {
+                    "name": "Fan 1 LED 27"
+                },
+                {
+                    "name": "Fan 1 LED 28"
+                },
+                {
+                    "name": "Fan 1 LED 29"
+                },
+                {
+                    "name": "Fan 1 LED 30"
+                },
+                {
+                    "name": "Fan 1 LED 31"
+                },
+                {
+                    "name": "Fan 1 LED 32"
+                },
+                {
+                    "name": "Fan 1 LED 33"
+                },
+                {
+                    "name": "Fan 1 LED 34"
+                },
+                {
+                    "name": "Fan 1 LED 35"
+                },
+                {
+                    "name": "Fan 1 LED 36"
+                },
+                {
+                    "name": "Fan 1 LED 37"
+                },
+                {
+                    "name": "Fan 1 LED 38"
+                },
+                {
+                    "name": "Fan 1 LED 39"
+                },
+                {
+                    "name": "Fan 1 LED 40"
+                },
+                {
+                    "name": "Fan 1 LED 41"
+                },
+                {
+                    "name": "Fan 1 LED 42"
+                },
+                {
+                    "name": "Fan 1 LED 43"
+                },
+                {
+                    "name": "Fan 2 LED 0"
+                },
+                {
+                    "name": "Fan 2 LED 1"
+                },
+                {
+                    "name": "Fan 2 LED 2"
+                },
+                {
+                    "name": "Fan 2 LED 3"
+                },
+                {
+                    "name": "Fan 2 LED 4"
+                },
+                {
+                    "name": "Fan 2 LED 5"
+                },
+                {
+                    "name": "Fan 2 LED 6"
+                },
+                {
+                    "name": "Fan 2 LED 7"
+                },
+                {
+                    "name": "Fan 2 LED 8"
+                },
+                {
+                    "name": "Fan 2 LED 9"
+                },
+                {
+                    "name": "Fan 2 LED 10"
+                },
+                {
+                    "name": "Fan 2 LED 11"
+                },
+                {
+                    "name": "Fan 2 LED 12"
+                },
+                {
+                    "name": "Fan 2 LED 13"
+                },
+                {
+                    "name": "Fan 2 LED 14"
+                },
+                {
+                    "name": "Fan 2 LED 15"
+                },
+                {
+                    "name": "Fan 2 LED 16"
+                },
+                {
+                    "name": "Fan 2 LED 17"
+                },
+                {
+                    "name": "Fan 2 LED 18"
+                },
+                {
+                    "name": "Fan 2 LED 19"
+                },
+                {
+                    "name": "Fan 2 LED 20"
+                },
+                {
+                    "name": "Fan 2 LED 21"
+                },
+                {
+                    "name": "Fan 2 LED 22"
+                },
+                {
+                    "name": "Fan 2 LED 23"
+                },
+                {
+                    "name": "Fan 2 LED 24"
+                },
+                {
+                    "name": "Fan 2 LED 25"
+                },
+                {
+                    "name": "Fan 2 LED 26"
+                },
+                {
+                    "name": "Fan 2 LED 27"
+                },
+                {
+                    "name": "Fan 2 LED 28"
+                },
+                {
+                    "name": "Fan 2 LED 29"
+                },
+                {
+                    "name": "Fan 2 LED 30"
+                },
+                {
+                    "name": "Fan 2 LED 31"
+                },
+                {
+                    "name": "Fan 2 LED 32"
+                },
+                {
+                    "name": "Fan 2 LED 33"
+                },
+                {
+                    "name": "Fan 2 LED 34"
+                },
+                {
+                    "name": "Fan 2 LED 35"
+                },
+                {
+                    "name": "Fan 2 LED 36"
+                },
+                {
+                    "name": "Fan 2 LED 37"
+                },
+                {
+                    "name": "Fan 2 LED 38"
+                },
+                {
+                    "name": "Fan 2 LED 39"
+                },
+                {
+                    "name": "Fan 2 LED 40"
+                },
+                {
+                    "name": "Fan 2 LED 41"
+                },
+                {
+                    "name": "Fan 2 LED 42"
+                },
+                {
+                    "name": "Fan 2 LED 43"
+                }
+            ],
+            "location": "HID: wireless:32:cb:84:e5:66:e1",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Rainbow",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Rainbow Morph",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Breathing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Runway",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Twinkle",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Tai Chi",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Mop Up",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Rainbow",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Warning",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Voice",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Mixing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Tide",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Scan",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Door",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Heart Beat",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Heart Beat Runway",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Disco",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Electric Current",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Reflect",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Gradient Ribbon",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Wing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Drumming",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Boomerang",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Candy Box",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Color Cycle",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Colorful Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Lottery",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Double Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Contest",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Mix",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Return Arc",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Double Arc",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                }
+            ],
+            "name": "UNI FAN SL-INF Wireless",
+            "serial": "wireless:32:cb:84:e5:66:e1",
+            "type": 4,
+            "vendor": "Lian Li",
+            "version": "1.0",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 44,
+                    "leds_max": 44,
+                    "leds_min": 44,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Fan 1",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 44,
+                    "leds_max": 44,
+                    "leds_min": 44,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Fan 2",
+                    "type": 1
+                }
+            ]
+        },
+        {
+            "active_mode": 0,
+            "colors": [
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+            ],
+            "description": "Lian Li UNI FAN SL-INF Wireless RGB Controller",
+            "display_name": "",
+            "flags": 2,
+            "leds": [
+                {
+                    "name": "Fan 1 LED 0"
+                },
+                {
+                    "name": "Fan 1 LED 1"
+                },
+                {
+                    "name": "Fan 1 LED 2"
+                },
+                {
+                    "name": "Fan 1 LED 3"
+                },
+                {
+                    "name": "Fan 1 LED 4"
+                },
+                {
+                    "name": "Fan 1 LED 5"
+                },
+                {
+                    "name": "Fan 1 LED 6"
+                },
+                {
+                    "name": "Fan 1 LED 7"
+                },
+                {
+                    "name": "Fan 1 LED 8"
+                },
+                {
+                    "name": "Fan 1 LED 9"
+                },
+                {
+                    "name": "Fan 1 LED 10"
+                },
+                {
+                    "name": "Fan 1 LED 11"
+                },
+                {
+                    "name": "Fan 1 LED 12"
+                },
+                {
+                    "name": "Fan 1 LED 13"
+                },
+                {
+                    "name": "Fan 1 LED 14"
+                },
+                {
+                    "name": "Fan 1 LED 15"
+                },
+                {
+                    "name": "Fan 1 LED 16"
+                },
+                {
+                    "name": "Fan 1 LED 17"
+                },
+                {
+                    "name": "Fan 1 LED 18"
+                },
+                {
+                    "name": "Fan 1 LED 19"
+                },
+                {
+                    "name": "Fan 1 LED 20"
+                },
+                {
+                    "name": "Fan 1 LED 21"
+                },
+                {
+                    "name": "Fan 1 LED 22"
+                },
+                {
+                    "name": "Fan 1 LED 23"
+                },
+                {
+                    "name": "Fan 1 LED 24"
+                },
+                {
+                    "name": "Fan 1 LED 25"
+                },
+                {
+                    "name": "Fan 1 LED 26"
+                },
+                {
+                    "name": "Fan 1 LED 27"
+                },
+                {
+                    "name": "Fan 1 LED 28"
+                },
+                {
+                    "name": "Fan 1 LED 29"
+                },
+                {
+                    "name": "Fan 1 LED 30"
+                },
+                {
+                    "name": "Fan 1 LED 31"
+                },
+                {
+                    "name": "Fan 1 LED 32"
+                },
+                {
+                    "name": "Fan 1 LED 33"
+                },
+                {
+                    "name": "Fan 1 LED 34"
+                },
+                {
+                    "name": "Fan 1 LED 35"
+                },
+                {
+                    "name": "Fan 1 LED 36"
+                },
+                {
+                    "name": "Fan 1 LED 37"
+                },
+                {
+                    "name": "Fan 1 LED 38"
+                },
+                {
+                    "name": "Fan 1 LED 39"
+                },
+                {
+                    "name": "Fan 1 LED 40"
+                },
+                {
+                    "name": "Fan 1 LED 41"
+                },
+                {
+                    "name": "Fan 1 LED 42"
+                },
+                {
+                    "name": "Fan 1 LED 43"
+                },
+                {
+                    "name": "Fan 2 LED 0"
+                },
+                {
+                    "name": "Fan 2 LED 1"
+                },
+                {
+                    "name": "Fan 2 LED 2"
+                },
+                {
+                    "name": "Fan 2 LED 3"
+                },
+                {
+                    "name": "Fan 2 LED 4"
+                },
+                {
+                    "name": "Fan 2 LED 5"
+                },
+                {
+                    "name": "Fan 2 LED 6"
+                },
+                {
+                    "name": "Fan 2 LED 7"
+                },
+                {
+                    "name": "Fan 2 LED 8"
+                },
+                {
+                    "name": "Fan 2 LED 9"
+                },
+                {
+                    "name": "Fan 2 LED 10"
+                },
+                {
+                    "name": "Fan 2 LED 11"
+                },
+                {
+                    "name": "Fan 2 LED 12"
+                },
+                {
+                    "name": "Fan 2 LED 13"
+                },
+                {
+                    "name": "Fan 2 LED 14"
+                },
+                {
+                    "name": "Fan 2 LED 15"
+                },
+                {
+                    "name": "Fan 2 LED 16"
+                },
+                {
+                    "name": "Fan 2 LED 17"
+                },
+                {
+                    "name": "Fan 2 LED 18"
+                },
+                {
+                    "name": "Fan 2 LED 19"
+                },
+                {
+                    "name": "Fan 2 LED 20"
+                },
+                {
+                    "name": "Fan 2 LED 21"
+                },
+                {
+                    "name": "Fan 2 LED 22"
+                },
+                {
+                    "name": "Fan 2 LED 23"
+                },
+                {
+                    "name": "Fan 2 LED 24"
+                },
+                {
+                    "name": "Fan 2 LED 25"
+                },
+                {
+                    "name": "Fan 2 LED 26"
+                },
+                {
+                    "name": "Fan 2 LED 27"
+                },
+                {
+                    "name": "Fan 2 LED 28"
+                },
+                {
+                    "name": "Fan 2 LED 29"
+                },
+                {
+                    "name": "Fan 2 LED 30"
+                },
+                {
+                    "name": "Fan 2 LED 31"
+                },
+                {
+                    "name": "Fan 2 LED 32"
+                },
+                {
+                    "name": "Fan 2 LED 33"
+                },
+                {
+                    "name": "Fan 2 LED 34"
+                },
+                {
+                    "name": "Fan 2 LED 35"
+                },
+                {
+                    "name": "Fan 2 LED 36"
+                },
+                {
+                    "name": "Fan 2 LED 37"
+                },
+                {
+                    "name": "Fan 2 LED 38"
+                },
+                {
+                    "name": "Fan 2 LED 39"
+                },
+                {
+                    "name": "Fan 2 LED 40"
+                },
+                {
+                    "name": "Fan 2 LED 41"
+                },
+                {
+                    "name": "Fan 2 LED 42"
+                },
+                {
+                    "name": "Fan 2 LED 43"
+                },
+                {
+                    "name": "Fan 3 LED 0"
+                },
+                {
+                    "name": "Fan 3 LED 1"
+                },
+                {
+                    "name": "Fan 3 LED 2"
+                },
+                {
+                    "name": "Fan 3 LED 3"
+                },
+                {
+                    "name": "Fan 3 LED 4"
+                },
+                {
+                    "name": "Fan 3 LED 5"
+                },
+                {
+                    "name": "Fan 3 LED 6"
+                },
+                {
+                    "name": "Fan 3 LED 7"
+                },
+                {
+                    "name": "Fan 3 LED 8"
+                },
+                {
+                    "name": "Fan 3 LED 9"
+                },
+                {
+                    "name": "Fan 3 LED 10"
+                },
+                {
+                    "name": "Fan 3 LED 11"
+                },
+                {
+                    "name": "Fan 3 LED 12"
+                },
+                {
+                    "name": "Fan 3 LED 13"
+                },
+                {
+                    "name": "Fan 3 LED 14"
+                },
+                {
+                    "name": "Fan 3 LED 15"
+                },
+                {
+                    "name": "Fan 3 LED 16"
+                },
+                {
+                    "name": "Fan 3 LED 17"
+                },
+                {
+                    "name": "Fan 3 LED 18"
+                },
+                {
+                    "name": "Fan 3 LED 19"
+                },
+                {
+                    "name": "Fan 3 LED 20"
+                },
+                {
+                    "name": "Fan 3 LED 21"
+                },
+                {
+                    "name": "Fan 3 LED 22"
+                },
+                {
+                    "name": "Fan 3 LED 23"
+                },
+                {
+                    "name": "Fan 3 LED 24"
+                },
+                {
+                    "name": "Fan 3 LED 25"
+                },
+                {
+                    "name": "Fan 3 LED 26"
+                },
+                {
+                    "name": "Fan 3 LED 27"
+                },
+                {
+                    "name": "Fan 3 LED 28"
+                },
+                {
+                    "name": "Fan 3 LED 29"
+                },
+                {
+                    "name": "Fan 3 LED 30"
+                },
+                {
+                    "name": "Fan 3 LED 31"
+                },
+                {
+                    "name": "Fan 3 LED 32"
+                },
+                {
+                    "name": "Fan 3 LED 33"
+                },
+                {
+                    "name": "Fan 3 LED 34"
+                },
+                {
+                    "name": "Fan 3 LED 35"
+                },
+                {
+                    "name": "Fan 3 LED 36"
+                },
+                {
+                    "name": "Fan 3 LED 37"
+                },
+                {
+                    "name": "Fan 3 LED 38"
+                },
+                {
+                    "name": "Fan 3 LED 39"
+                },
+                {
+                    "name": "Fan 3 LED 40"
+                },
+                {
+                    "name": "Fan 3 LED 41"
+                },
+                {
+                    "name": "Fan 3 LED 42"
+                },
+                {
+                    "name": "Fan 3 LED 43"
+                }
+            ],
+            "location": "HID: wireless:37:73:62:62:32:e1",
+            "modes": [
+                {
+                    "brightness": 0,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Rainbow",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Rainbow Morph",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Breathing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Runway",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Twinkle",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Tai Chi",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Mop Up",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Rainbow",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Warning",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Voice",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Mixing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Tide",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Scan",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Door",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Heart Beat",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Heart Beat Runway",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Disco",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Electric Current",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Reflect",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Gradient Ribbon",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Wing",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Drumming",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Boomerang",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Candy Box",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 0,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 1,
+                    "flags": 23,
+                    "name": "Color Cycle",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Colorful Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Lottery",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Double Meteor",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Contest",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Meteor Mix",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Return Arc",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                },
+                {
+                    "brightness": 4,
+                    "brightness_max": 4,
+                    "brightness_min": 0,
+                    "color_mode": 2,
+                    "colors": [
+                        16777215
+                    ],
+                    "colors_max": 4,
+                    "colors_min": 1,
+                    "direction": 1,
+                    "flags": 87,
+                    "name": "Double Arc",
+                    "speed": 2,
+                    "speed_max": 4,
+                    "speed_min": 0
+                }
+            ],
+            "name": "UNI FAN SL-INF Wireless",
+            "serial": "wireless:37:73:62:62:32:e1",
+            "type": 4,
+            "vendor": "Lian Li",
+            "version": "1.0",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 44,
+                    "leds_max": 44,
+                    "leds_min": 44,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Fan 1",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 44,
+                    "leds_max": 44,
+                    "leds_min": 44,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Fan 2",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 0,
+                    "leds_count": 44,
+                    "leds_max": 44,
+                    "leds_min": 44,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "Fan 3",
+                    "type": 1
                 }
             ]
         },
@@ -1225,293 +6194,6 @@
                         "width": 0
                     },
                     "name": "Addressable RGB Header 4",
-                    "type": 1
-                }
-            ]
-        },
-        {
-            "active_mode": 0,
-            "colors": [
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215,
-                16777215
-            ],
-            "description": "Lian Li Universal Screen Device",
-            "display_name": "",
-            "flags": 1,
-            "leds": [
-                {
-                    "name": "Screen Lighting LED 0"
-                },
-                {
-                    "name": "Screen Lighting LED 1"
-                },
-                {
-                    "name": "Screen Lighting LED 2"
-                },
-                {
-                    "name": "Screen Lighting LED 3"
-                },
-                {
-                    "name": "Screen Lighting LED 4"
-                },
-                {
-                    "name": "Screen Lighting LED 5"
-                },
-                {
-                    "name": "Screen Lighting LED 6"
-                },
-                {
-                    "name": "Screen Lighting LED 7"
-                },
-                {
-                    "name": "Screen Lighting LED 8"
-                },
-                {
-                    "name": "Screen Lighting LED 9"
-                },
-                {
-                    "name": "Screen Lighting LED 10"
-                },
-                {
-                    "name": "Screen Lighting LED 11"
-                },
-                {
-                    "name": "Screen Lighting LED 12"
-                },
-                {
-                    "name": "Screen Lighting LED 13"
-                },
-                {
-                    "name": "Screen Lighting LED 14"
-                },
-                {
-                    "name": "Screen Lighting LED 15"
-                },
-                {
-                    "name": "Screen Lighting LED 16"
-                },
-                {
-                    "name": "Screen Lighting LED 17"
-                },
-                {
-                    "name": "Screen Lighting LED 18"
-                },
-                {
-                    "name": "Screen Lighting LED 19"
-                },
-                {
-                    "name": "Screen Lighting LED 20"
-                },
-                {
-                    "name": "Screen Lighting LED 21"
-                },
-                {
-                    "name": "Screen Lighting LED 22"
-                },
-                {
-                    "name": "Screen Lighting LED 23"
-                },
-                {
-                    "name": "Screen Lighting LED 24"
-                },
-                {
-                    "name": "Screen Lighting LED 25"
-                },
-                {
-                    "name": "Screen Lighting LED 26"
-                },
-                {
-                    "name": "Screen Lighting LED 27"
-                },
-                {
-                    "name": "Screen Lighting LED 28"
-                },
-                {
-                    "name": "Screen Lighting LED 29"
-                },
-                {
-                    "name": "Screen Lighting LED 30"
-                },
-                {
-                    "name": "Screen Lighting LED 31"
-                },
-                {
-                    "name": "Screen Lighting LED 32"
-                },
-                {
-                    "name": "Screen Lighting LED 33"
-                },
-                {
-                    "name": "Screen Lighting LED 34"
-                },
-                {
-                    "name": "Screen Lighting LED 35"
-                },
-                {
-                    "name": "Screen Lighting LED 36"
-                },
-                {
-                    "name": "Screen Lighting LED 37"
-                },
-                {
-                    "name": "Screen Lighting LED 38"
-                },
-                {
-                    "name": "Screen Lighting LED 39"
-                },
-                {
-                    "name": "Screen Lighting LED 40"
-                },
-                {
-                    "name": "Screen Lighting LED 41"
-                },
-                {
-                    "name": "Screen Lighting LED 42"
-                },
-                {
-                    "name": "Screen Lighting LED 43"
-                },
-                {
-                    "name": "Screen Lighting LED 44"
-                },
-                {
-                    "name": "Screen Lighting LED 45"
-                },
-                {
-                    "name": "Screen Lighting LED 46"
-                },
-                {
-                    "name": "Screen Lighting LED 47"
-                },
-                {
-                    "name": "Screen Lighting LED 48"
-                },
-                {
-                    "name": "Screen Lighting LED 49"
-                },
-                {
-                    "name": "Screen Lighting LED 50"
-                },
-                {
-                    "name": "Screen Lighting LED 51"
-                },
-                {
-                    "name": "Screen Lighting LED 52"
-                },
-                {
-                    "name": "Screen Lighting LED 53"
-                },
-                {
-                    "name": "Screen Lighting LED 54"
-                },
-                {
-                    "name": "Screen Lighting LED 55"
-                },
-                {
-                    "name": "Screen Lighting LED 56"
-                },
-                {
-                    "name": "Screen Lighting LED 57"
-                },
-                {
-                    "name": "Screen Lighting LED 58"
-                },
-                {
-                    "name": "Screen Lighting LED 59"
-                }
-            ],
-            "location": "USB: 0416:8050",
-            "modes": [
-                {
-                    "brightness": 0,
-                    "brightness_max": 0,
-                    "brightness_min": 0,
-                    "color_mode": 1,
-                    "colors_max": 0,
-                    "colors_min": 0,
-                    "direction": 0,
-                    "flags": 32,
-                    "name": "Direct",
-                    "speed": 0,
-                    "speed_max": 0,
-                    "speed_min": 0
-                }
-            ],
-            "name": "Lian Li Universal Screen",
-            "serial": "",
-            "type": 20,
-            "vendor": "Lian Li",
-            "version": "",
-            "zones": [
-                {
-                    "display_name": "",
-                    "flags": 0,
-                    "leds_count": 60,
-                    "leds_max": 60,
-                    "leds_min": 60,
-                    "matrix_map": {
-                        "height": 0,
-                        "width": 0
-                    },
-                    "name": "Screen Lighting",
                     "type": 1
                 }
             ]

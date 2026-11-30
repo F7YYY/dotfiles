@@ -24,6 +24,7 @@ environment {
 spawn-at-startup "sh" "-c" "pgrep -x exporter >/dev/null || exporter --local"
 spawn-at-startup "sh" "-c" "pgrep -x startups >/dev/null || startups --launch"
 spawn-at-startup "sh" "-c" "pgrep -x backup >/dev/null || backup"
+spawn-at-startup "sh" "-c" "pgrep -x noctalia >/dev/null || noctalia"
 
 //──────────────────────────────────────────────────────(INPUT)───//
 prefer-no-csd
