@@ -1,15 +1,15 @@
 [color]
-foreground = '#ffb2be'
+foreground = '#c1c7ce'
 
 gradient = 1
-gradient_color_1 = '#5f2834'
-gradient_color_2 = '#ffb2be'
-gradient_color_3 = '#da8f9c'
+gradient_color_1 = '#464c52'
+gradient_color_2 = '#c1c7ce'
+gradient_color_3 = '#b7bcc3'
 
 horizontal_gradient = 0
-horizontal_gradient_color_1 = '#5f2834'
-horizontal_gradient_color_2 = '#ffb2be'
-horizontal_gradient_color_3 = '#da8f9c'
-horizontal_gradient_color_4 = '#ffb2be'
-horizontal_gradient_color_5 = '#5f2834'
+horizontal_gradient_color_1 = '#464c52'
+horizontal_gradient_color_2 = '#c1c7ce'
+horizontal_gradient_color_3 = '#b7bcc3'
+horizontal_gradient_color_4 = '#c1c7ce'
+horizontal_gradient_color_5 = '#464c52'
 
