@@ -26,7 +26,7 @@
 #───(AUR: zsh-syntax-highlighting)
 [[ -f "/usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]] && source "/usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 #───(STARSHIP)
-#eval "$(starship init zsh)"
+eval "$(starship init zsh)"
 
 #──────────────────────────────(AUTO_COMPLETE)───
 _comp_options+=(globdots)   # hidden files are included
