@@ -4,14 +4,13 @@
 #   / / __     / /    / /     / /_/ /  / / / /   / __  |  #
 #  / /_/ /   _/ /    / /     / __  /  / /_/ /   / /_/ /   #
 #  \____/   /___/   /_/     /_/ /_/   \____/   /_____/    #
-#														  #
-###############──"https://github.com/F7YYY"──##############
-#
+#                                                         #
+##########──"https://github.com/f7yyy/dotfiles"──##########
+
 [user]
 	name = F7YYY
 	email = 38305613+F7YYY@users.noreply.github.com
-	signingkey = /home/snakeye/.ssh/id_ed25519.pub
-	#signingkey = $HOME/.ssh/id_ed25519
+	signingkey = ~/.ssh/id_ed25519.pub	
 [core]
 	editor = nvim
 	whitespace = fix,-indent-with-non-tab,trailing-space,cr-at-eol
