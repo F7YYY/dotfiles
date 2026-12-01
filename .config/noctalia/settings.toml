@@ -22,7 +22,7 @@ widget_spacing = 10
     accordion = false
     accordion_direction = "end"
     enabled = true
-    fill = "surface_variant"
+    fill = "surface_container"
     id = "g2"
     members = [ "notifications", "clock", "weather", "widget" ]
     opacity = 0.19999998807907104
@@ -32,7 +32,7 @@ widget_spacing = 10
     accordion = true
     accordion_direction = "start"
     enabled = true
-    fill = "surface_variant"
+    fill = "surface_container"
     id = "g3"
     members = [ "session", "clipboard", "wallhaven", "wallpaper_2", "wallpaper", "keybinds", "control-center", "widget_2" ]
     opacity = 0.19999998807907104
@@ -42,7 +42,7 @@ widget_spacing = 10
     accordion = false
     accordion_direction = "start"
     enabled = true
-    fill = "surface_variant"
+    fill = "surface_container"
     id = "g4"
     members = [ "output_volume", "input_volume", "brightness", "status", "airpods", "bluetooth", "network", "battery" ]
     opacity = 0.19999998807907104
@@ -52,7 +52,7 @@ widget_spacing = 10
     accordion = false
     accordion_direction = "end"
     enabled = true
-    fill = "surface_variant"
+    fill = "surface_container"
     id = "g1"
     members = [ "launcher", "workspaces", "tray" ]
     opacity = 0.19999998807907104
@@ -62,7 +62,7 @@ widget_spacing = 10
     accordion = true
     accordion_direction = "start"
     enabled = true
-    fill = "surface_variant"
+    fill = "surface_container"
     id = "g5"
     members = [ "gamermode", "monitor", "sysmon" ]
     opacity = 0.19999998807907104
@@ -72,7 +72,7 @@ widget_spacing = 10
     accordion = false
     accordion_direction = "end"
     enabled = true
-    fill = "surface_variant"
+    fill = "surface_container"
     id = "g6"
     members = [ "launcher_2", "media" ]
     opacity = 0.19999998807907104
@@ -84,7 +84,7 @@ sync_all_monitors = true
 
 [calendar]
 enabled = true
-event_time_format = "nigga"
+event_time_format = "%T"
 refresh_minutes = 5
 
     [calendar.account.gmail]
@@ -178,7 +178,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -205,7 +205,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -232,7 +232,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -259,7 +259,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-5".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -286,7 +286,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DVI-I-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -313,7 +313,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DVI-I-2".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -340,7 +340,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DVI-I-3".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -367,7 +367,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.0
         background_radius = 0.0
         center_password_text = true
@@ -419,11 +419,6 @@ browser_placement = "attached"
 auto_open_filemanager = true
 manager_placement = "attached"
 
-[plugin_settings."blackbartblues/keymap"]
-card_opacity = 40
-columns = 4
-panel_placement = "attached"
-
 [plugin_settings."harveywuk/airpods"]
 panel_open_near_click = false
 
@@ -435,9 +430,6 @@ show_actions = true
 
 [plugin_settings."marccvictoria/llamanager"]
 panel_open_near_click = false
-panel_placement = "attached"
-
-[plugin_settings."neyfua/obs-integration"]
 panel_placement = "attached"
 
 [plugin_settings."noctalia/notes"]
@@ -473,7 +465,6 @@ enabled = [
 ]
 
 [shell]
-app_icon_colorize = true
 avatar_path = "/var/lib/AccountsService/icons/snakeye"
 date_format = ""
 external_ip_enabled = true
@@ -683,10 +674,6 @@ type = "nomadcxx/gslapper:wallpaper"
 
 [widget.widget]
 type = "marccvictoria/llamanager:widget"
-
-[widget.widget_2]
-glyph = "book-download"
-type = "yuuto/arch-updater:widget"
 
 [widget.workspaces]
 style = "focus_hint"
