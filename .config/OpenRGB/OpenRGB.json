@@ -2045,7 +2045,7 @@
         "numerical_labels": true,
         "run_zone_checks": true,
         "show_led_view": true,
-        "tabs_on_top": false
+        "tabs_on_top": true
     },
     "YeelightDevices": null
 }
