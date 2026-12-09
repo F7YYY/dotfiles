@@ -54,6 +54,7 @@ Thumbs.db
 ###########
 .cargo
 .cache
+.gnupg
 .lmstudio*
 .local
 .nv
@@ -66,6 +67,7 @@ Desktop
 Documents
 Downloads
 Games
+go
 Music
 #Pictures
 Videos
