@@ -1,0 +1,111 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "use_system_window_tabs": true,
+  "tabs": {
+    "file_icons": true,
+    "git_status": true
+  },
+  "title_bar": {
+    "open_menus_on_hover": false,
+    "show_menus": false,
+    "show_branch_status_icon": true
+  },
+  "git_panel": {
+    "file_icons": true
+  },
+  "terminal": {
+    "show_count_badge": true,
+    "bell": "system"
+  },
+  "git": {
+    "inline_blame": {
+      "show_commit_summary": true
+    },
+    "auto_fetch": {
+      "enabled": true
+    },
+    "date_format": "locale"
+  },
+  "proxy": "",
+  "use_smartcase_search": true,
+  "search": {
+    "whole_word": false
+  },
+  "diagnostics": {
+    "inline": {
+      "enabled": true
+    }
+  },
+  "prettier": {
+    "allowed": true
+  },
+  "colorize_brackets": true,
+  "inlay_hints": {
+    "show_background": true,
+    "enabled": true
+  },
+  "vim": {
+    "gdefault": false,
+    "use_smartcase_find": true
+  },
+  "autoscroll_on_clicks": false,
+  "mouse_wheel_zoom": false,
+  "double_click_in_multibuffer": "open",
+  "which_key": {
+    "enabled": true
+  },
+  "autosave": "on_focus_change",
+  "helix_mode": false,
+  "cursor_animation": {
+    "enabled": true
+  },
+  "markdown_preview": {
+    "open_markdown_files_in_preview": true,
+    "font_family": "Ndot 57"
+  },
+  "ui_font_family": "Ndot 57",
+  "buffer_font_family": "Ndot 57",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "vim_mode": true,
+  "agent_servers": {
+    "cursor": {
+      "type": "registry"
+    },
+    "github-copilot-cli": {
+      "type": "registry"
+    },
+    "codex-acp": {
+      "type": "registry"
+    },
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "base_keymap": "Zed",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "Noctalia Dark Transparent",
+    "dark": "Noctalia Dark Transparent",
+  },
+}

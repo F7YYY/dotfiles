@@ -238,3 +238,8 @@ plugins=(
 ZSH_CACHE_DIR=$HOME/.cache/oh-my-zsh
 [[ ! -d $ZSH_CACHE_DIR ]] && mkdir -p $ZSH_CACHE_DIR
 [[ -f "$ZSH/oh-my-zsh.sh" ]] && source "$ZSH/oh-my-zsh.sh"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/snakeye/.lmstudio/bin"
+# End of LM Studio CLI section
+

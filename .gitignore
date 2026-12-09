@@ -5,16 +5,16 @@
 #  / /_/ /   _/ /    / /     / __  /  / /_/ /   / /_/ /   #
 #  \____/   /___/   /_/     /_/ /_/   \____/   /_____/    #
 #														  #
-###############──"https://github.com/F7YYY"──##############
+##########──"https://github.com/f7yyy/dotfiles"──##########
 #
 # Compiled source #
 ###################
-*.com
-*.class
-*.dll
-*.exe
-*.o
-*.so
+#*.com
+#*.class
+#*.dll
+#*.exe
+#*.o
+#*.so
 
 # Temporary files #
 ###################
@@ -24,14 +24,14 @@
 
 # Packages #
 ############
-*.7z
-*.dmg
-*.gz
-*.iso
-*.jar
-*.rar
-*.tar
-*.zip
+#*.7z
+#*.dmg
+#*.gz
+#*.iso
+#*.jar
+#*.rar
+#*.tar
+#*.zip
 
 # Logs #
 ######################
@@ -43,7 +43,29 @@
 ehthumbs.db
 Icon?
 Thumbs.db
+.*history
+.zcomp*
 
 # Editor files #
 ################
-.vscode
+#.vscode
+
+# Sources #
+###########
+.cargo
+.cache
+.lmstudio*
+.local
+.nv
+.npm
+.pki
+.ssh
+.steam
+.var
+Desktop
+Documents
+Downloads
+Games
+Music
+#Pictures
+Videos

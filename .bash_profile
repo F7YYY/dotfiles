@@ -478,3 +478,8 @@ Packaged:     $PACKAGED
 
     printf "\n[%s]: - INSTALLATION_COMPLETE\n" "$DISTRO"
 }
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/snakeye/.lmstudio/bin"
+# End of LM Studio CLI section
+

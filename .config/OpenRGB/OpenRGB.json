@@ -11,9 +11,6 @@
             }
         ]
     },
-    "DDPDevices": null,
-    "DMXDevices": null,
-    "DebugDevices": null,
     "Detectors": {
         "detectors": {
             "AMD Wraith Prism": true,
@@ -533,7 +530,6 @@
             "Crucial Ballistix": true,
             "DDP": true,
             "DMX": true,
-            "DZTECH DZ60RGB_ANSI": true,
             "Dark Project KD3B V2": true,
             "Das Keyboard Q4 RGB": true,
             "Das Keyboard Q5 RGB": true,
@@ -1948,12 +1944,8 @@
             "iGame GeForce RTX 5070 Ti Ultra W OC": true,
             "iGame GeForce RTX 5070 Ultra W OC-V": true,
             "iGame GeForce RTX 5080 Ultra W OC": true
-        },
-        "hid_safe_mode": false
+        }
     },
-    "E131Devices": null,
-    "ElgatoKeyLightDevices": null,
-    "ElgatoLightStripDevices": null,
     "Gigabyte RGB Fusion 2 SMBus": {
         "SupportedDevices": [
             "B450 AORUS ELITE",
@@ -1979,18 +1971,11 @@
             "Z370 AORUS Ultra Gaming-CF"
         ]
     },
-    "GoveeDevices": null,
-    "KasaSmartDevices": null,
-    "LEDStripDevices": null,
-    "LIFXDevices": null,
     "LogManager": {
         "log_console": true,
         "log_file": false,
         "loglevel": 2
     },
-    "NanoleafDevices": null,
-    "PhilipsHueDevices": null,
-    "PhilipsWizDevices": null,
     "ProfileManager": {
         "exit_profile": {
             "enabled": true,
@@ -2017,16 +2002,6 @@
             "name": "WHITE"
         }
     },
-    "QMKOpenRGBDevices": {
-        "devices": [
-            {
-                "name": "DZTECH DZ60RGB_ANSI",
-                "usb_pid": "1221",
-                "usb_vid": "445a"
-            }
-        ]
-    },
-    "QMKVialRGBDevices": null,
     "Server": {
         "all_controllers": true,
         "default_host": "127.0.0.1",
@@ -2035,10 +2010,6 @@
     },
     "UserInterface": {
         "compact_tabs": true,
-        "disable_key_expansion": true,
-        "geometry": {
-            "load_geometry": false
-        },
         "hex_format": "RGB",
         "minimize_on_close": true,
         "monochrome_tray_icon": true,
@@ -2046,6 +2017,5 @@
         "run_zone_checks": true,
         "show_led_view": true,
         "tabs_on_top": true
-    },
-    "YeelightDevices": null
+    }
 }

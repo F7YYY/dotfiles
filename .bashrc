@@ -303,3 +303,8 @@ if [[ -n "$BASH_VERSION" ]]; then
   # alias bashconfig="mate $HOME/.bashrc"
   # alias ohmybash="mate $OMB"
 fi
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/snakeye/.lmstudio/bin"
+# End of LM Studio CLI section
+

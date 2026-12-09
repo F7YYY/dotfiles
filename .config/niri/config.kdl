@@ -12,7 +12,6 @@
 //
 //─────────────────────────────────────────────────────(SOURCE)───//
 include "monitor.kdl"           // AUR:nwg-displays
-include "noctalia.kdl"          // AUR:noctalia-git
 
 //────────────────────────────────────────────────(ENVIRONMENT)───//
 environment {
@@ -320,3 +319,5 @@ binds {
 debug {
     honor-xdg-activation-with-invalid-serial
 }
+
+include "noctalia.kdl"
