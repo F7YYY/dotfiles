@@ -583,6 +583,76 @@ position = "top_center"
 border_width = 2.0
 follow_focused_output = true
 
+[plugin_settings."3dprogramin/ufw"]
+panel_placement = "attached"
+
+[plugin_settings."aabidk20/yt-music"]
+mini_placement = "attached"
+panel_placement = "attached"
+
+[plugin_settings."alexander/game-launcher"]
+browser_placement = "attached"
+browser_position = "auto"
+original_placement = "attached"
+original_position = "auto"
+steampoacher_enabled = true
+use_launcher_history = true
+
+[plugin_settings."aristides/udiskie"]
+manager_placement = "attached"
+
+[plugin_settings."cero800/arch-audit"]
+check_hours = 4
+
+[plugin_settings."harveywuk/airpods"]
+panel_open_near_click = false
+panel_position = "auto"
+
+[plugin_settings."kenn/keybind-cheatsheet"]
+cheatsheet_open_near_click = false
+cheatsheet_placement = "attached"
+cheatsheet_position = "auto"
+columns = 4
+show_actions = true
+
+[plugin_settings."marccvictoria/llamanager"]
+modelfile_path = "/home/snakeye/Documents/LLM"
+panel_open_near_click = false
+panel_placement = "attached"
+
+[plugin_settings."noctalia/notes"]
+panel_placement = "attached"
+panel_position = "auto"
+
+[plugin_settings."noctalia/wallhaven"]
+api_key = "L9GVWzsO7oXGNrUdaRBKU6bKZfbw6u16"
+download_dir = "/home/snakeye/Pictures/Wallpapers/WallHaven"
+
+[plugin_settings."nomadcxx/gamer-mode"]
+poll_interval = "2"
+profile = "heavy"
+
+[plugin_settings."nomadcxx/gslapper"]
+fade_duration = 0.1
+fps_cap = "100"
+hidden_behavior = "auto-stop"
+scale = "stretch"
+video_directory = "~/Pictures/Wallpapers/ANIMATED"
+
+[plugin_settings."robpidev/ai-hub"]
+chat_placement = "attached"
+chat_position = "auto"
+tool_permission = "ask"
+web_search = true
+
+[plugin_settings."snowballons/grabit"]
+menu_placement = "attached"
+settings_placement = "attached"
+
+[plugin_settings."thaer99ob/default-apps"]
+manager_placement = "attached"
+manager_position = "auto"
+
 [plugins]
 auto_update = "all"
 enabled = [
@@ -594,7 +664,16 @@ enabled = [
     "noctalia/notes",
     "aristides/udiskie",
     "noctalia/wallhaven",
-    "nomadcxx/gslapper"
+    "nomadcxx/gslapper",
+    "robpidev/ai-hub",
+    "cero800/arch-audit",
+    "thaer99ob/default-apps",
+    "nightwatch75/dns-switcher",
+    "snowballons/grabit",
+    "windowsoffender/lamzu-mouse-battery",
+    "3dprogramin/ufw",
+    "tordex/xwayland",
+    "aabidk20/yt-music"
 ]
 
 [shell]
@@ -764,13 +843,13 @@ transition_on_startup = true
     recursive = true
 
     [wallpaper.default]
-    path = "/home/snakeye/Pictures/Wallpapers/KEEB/1.png"
+    path = "/home/snakeye/Pictures/Wallpapers/WallHaven/wallhaven-gpmv73.png"
 
     [wallpaper.last]
-    path = "/home/snakeye/Pictures/Wallpapers/KEEB/1.png"
+    path = "/home/snakeye/.local/state/noctalia/plugins/data/nomadcxx/gslapper/thumb-8143f189.jpg"
 
     [wallpaper.monitors.DP-3]
-    path = "/home/snakeye/Pictures/Wallpapers/KEEB/1.png"
+    path = "/home/snakeye/.local/state/noctalia/plugins/data/nomadcxx/gslapper/thumb-8143f189.jpg"
 
     [[wallpaper.favorite]]
     palette_source = "wallpaper"

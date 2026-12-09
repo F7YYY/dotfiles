@@ -8,68 +8,77 @@
 //|   #+#   #+#+#       #+#       #+#    #+#      #+#            |//
 //|  ###    ####   ###########   ###    ###  ###########         |//
 ///──────────────────────────────────────────────────────────────///
-//////////(https://niri-wm.github.io/niri/Configuration)////////////
+///////////(https://niri-wm.github.io/niri/Configuration)///////////
 //
 //─────────────────────────────────────────────────────(SOURCE)───//
-include "monitor.kdl"           // AUR:nwg-displays
+include "monitor.kdl"		// AUR:nwg-displays
+include "noctalia.kdl"		// AUR:noctalia
 
 //────────────────────────────────────────────────(ENVIRONMENT)───//
 environment {
-    // XDG_CURRENT_DESKTOP "niri"
-    // XDG_SESSION_DESKTOP "niri"
+	// XDG_CURRENT_DESKTOP "niri"
+	// XDG_SESSION_DESKTOP "niri"
+	// QT_QPA_PLATFORM "wayland"
+	// SDL_VIDEODRIVER "wayland"
 }
 
 //─────────────────────────────────────────────────────(DAEMON)───//
-spawn-at-startup "sh" "-c" "pgrep -x exporter >/dev/null || exporter --local"
-spawn-at-startup "sh" "-c" "pgrep -x startups >/dev/null || startups --launch"
-spawn-at-startup "sh" "-c" "pgrep -x backup >/dev/null || backup"
-spawn-at-startup "sh" "-c" "pgrep -x noctalia >/dev/null || noctalia"
+spawn-sh-at-startup "command -v exporter >/dev/null && ! pgrep -x exporter >/dev/null && exporter --local"
+spawn-sh-at-startup "command -v startups >/dev/null && ! pgrep -x startups >/dev/null && startups --launch"
+spawn-sh-at-startup "command -v backup >/dev/null && ! pgrep -x backup >/dev/null && backup"
+spawn-sh-at-startup "command -v noctalia >/dev/null && ! pgrep -x noctalia >/dev/null && noctalia"
+spawn-sh-at-startup "command -v oniri >/dev/null && ! pgrep -x oniri >/dev/null && oniri"
 
 //──────────────────────────────────────────────────────(INPUT)───//
 prefer-no-csd
-screenshot-path         "~/Pictures/Screenshots/%F_%T.png"
-output                  "" { variable-refresh-rate; }
-cursor                  { hide-when-typing; }
+screenshot-path "$HOME/Pictures/Screenshots/%F_%X.png"
+output "*" {
+	variable-refresh-rate
+}
+cursor {
+	hide-when-typing
+    hide-after-inactive-ms 3000
+}
 input {
-    // workspace-auto-back-and-forth
-    // warp-mouse-to-focus
-    // focus-follows-mouse max-scroll-amount="0%"
+	// workspace-auto-back-and-forth
+	// warp-mouse-to-focus
+	// focus-follows-mouse max-scroll-amount="0%"
     keyboard {
-        repeat-delay    200
-        repeat-rate     40
+        repeat-delay 200
+        repeat-rate 40
         xkb {
-            layout      "us"     // localectl set-x11-keymap
-            // options     "grp:win_space_toggle,compose:ralt,ctrl:nocaps"
+            layout "us"		// localectl set-x11-keymap
+			// options "grp:win_space_toggle,compose:ralt,ctrl:nocaps"
         }
         numlock
     }
     mouse {
         // off
         // natural-scroll
-        accel-speed     0.0
-        accel-profile   "flat"
-        scroll-method   "no-scroll"
+        accel-speed 0.0
+        accel-profile "flat"
+        scroll-method "no-scroll"
     }
     touchpad {
         // off
-        // tap
-        // dwt
+        tap
+        dwt
         // dwtp
         // drag false
         // drag-lock
         // natural-scroll
-        accel-speed     0.0
-        accel-profile   "flat"
-        scroll-method   "two-finger"
+        accel-speed 0.0
+        accel-profile "flat"
+        scroll-method "two-finger"
         disabled-on-external-mouse
     }
     trackpoint {
+        accel-speed 0.0
         // off
         // natural-scroll
-        accel-speed     0.0
-        accel-profile   "flat"
-        // scroll-method   "on-button-down"
-        // scroll-button   273
+        accel-profile "flat"
+        // scroll-method "on-button-down"
+        // scroll-button 273
         // scroll-button-lock
         middle-emulation
     }
@@ -78,14 +87,14 @@ input {
 //─────────────────────────────────────────────────────(LAYOUT)───//
 overview {
     // off
-    backdrop-color  "#222222"
-    workspace-shadow {}
+	// backdrop-color "#222222"
+    // workspace-shadow {}
 }
 layout {
     gaps 10
-    center-focused-column "never"
-    background-color "transparent"
+    center-focused-column "on-overflow"
     always-center-single-column false
+    background-color "transparent"
     default-column-width {
         proportion 0.5
     }
@@ -101,39 +110,61 @@ layout {
         proportion 0.75
         proportion 1.00
     }
-    focus-ring { off; }
+    focus-ring {
+        off
+    }
     border {
-        // off
+		// off
         width 2
         // active-color "#FFFFFF"
         // inactive-color "#AAAAAA"
-        urgent-color "#FF0000"
-        active-gradient from="#FFFFFF" to="#444444" angle=180 relative-to="workspace-view" in="oklch longer hue"
-        inactive-gradient from="#AAAAAA" to="#444444" angle=180 relative-to="workspace-view" in="oklch longer hue"
+        // urgent-color "#FF0000"
+        // active-gradient from="#FFFFFF" to="#444444" angle=180 relative-to="workspace-view" in="oklch longer hue"
+        // inactive-gradient from="#AAAAAA" to="#444444" angle=180 relative-to="workspace-view" in="oklch longer hue"
     }
     shadow {
-        // off
+		// off
         draw-behind-window true
-        softness    12
-        spread      4
-        offset      x=0 y=0
-        color       "#000000"
+        softness 12
+        spread 4
+        offset x=0 y=0
+        // color "#000000"
     }
     struts {
-        left    0
-        right   0
-        top     0
-        bottom  0
+        left 0
+        right 0
+        top 0
+        bottom 0
+    }
+    tab-indicator {
+        // off
+        on
+        hide-when-single-tab
+        place-within-column
+        gap 5
+        width 4
+        length total-proportion=1.0
+        position "right"
+        gaps-between-tabs 2
+        corner-radius 8
+        // active-color "#FFFFFF"
+        // inactive-color "#666666"
+        // urgent-color "#FF5555"
+    }
+    insert-hint {
+        on
+        // color "#FFFFFF40"
     }
 }
 hotkey-overlay {
     skip-at-startup
+    hide-not-bound
 }
 
 //─────────────────────────────────────────────────(ANIMATIONS)───//
 animations {
-    // off
-    // slowdown 1.0
+	// off
+	// slowdown 1.0
     window-open {
         duration-ms 100
         curve "ease-out-quad"
@@ -146,10 +177,10 @@ animations {
         spring damping-ratio=0.9 stiffness=800 epsilon=0.0001
     }
     window-resize {
-        spring damping-ratio=0.9 stiffness=1000 epsilon=0.0001
+        spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
     }
     workspace-switch {
-        spring damping-ratio=0.9 stiffness=1000 epsilon=0.0001
+        spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
     }
     overview-open-close {
         spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
@@ -158,40 +189,71 @@ animations {
         spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
     }
     config-notification-open-close {
-        spring damping-ratio=0.9 stiffness=1200 epsilon=0.001
+        spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
     }
     screenshot-ui-open {
-        duration-ms 200
+        duration-ms 100
         curve "ease-out-quad"
     }
 }
 
 //───────────────────────────────────────────────────────(BLUR)───//
 blur {
-    passes      2       // DEFAULT: 3
-    offset      1.0     // DEFAULT: 3.0
-    noise       0.0     // DEFAULT: 0.02
-    saturation  0.0     // DEFAULT: 1.5
+	// off
+    passes 2
+    offset 2.0
+    noise 0.0
+    saturation 1.0
 }
 
 //────────────────────────────────────────────────────(WINDOWS)───//
 window-rule {
-    geometry-corner-radius  10
-    clip-to-geometry        true
-    opacity                 0.90
+    geometry-corner-radius 10
+    clip-to-geometry true
+    opacity 0.90
     background-effect {
-        blur    true
-        xray    true
+        blur true
+        xray true
     }
 }
 window-rule {
-    match title="^(Open|Save|Save As|File Upload|Preferences|Settings|Picture-in-Picture)$"
+    match title="^(Open|Save|Save As|File Upload|File Chooser|Select|Preferences|Settings|Properties|Print|Authentication Required|Confirm|Confirmation|Warning|Error)$"
     open-floating true
 }
 window-rule {
-    match app-id=r#"^(org\.keepassxc\.KeePassXC|org\.gnome\.World\.Secrets)$"#
+    match title="^(Picture-in-Picture|Picture in Picture)$"
+    open-floating true
+    // default-column-width { fixed 480; }
+    // default-window-height { fixed 270; }
+    // default-floating-position x=24 y=24 relative-to="bottom-right"
+}
+window-rule {
+    match is-floating=true
+    geometry-corner-radius 10
+    clip-to-geometry true
+    shadow {
+        on
+        softness 16
+        spread 4
+        // offset x=0 y=4
+        // color "#000000"
+    }
+}
+window-rule {
+    match is-urgent=true
+    border {
+        on
+        // urgent-color "#FF0000"
+    }
+}
+window-rule {
+    match title=".*(Password|Passwords|Authentication|Unlock|Security|Private|Sensitive|Vault|Secrets|Credentials|KeePass|Incognito).*"
     block-out-from "screen-capture"
-    //block-out-from "screencast"
+}
+window-rule {
+    match title=".*(Password|Passwords|Authentication|Unlock|Security|Private|Sensitive|Vault|Secrets|Credentials|KeePass|Incognito).*"
+    block-out-from "screencast"
+
 }
 
 //─────────────────────────────────────────────────────(LAYERS)───//
@@ -208,116 +270,129 @@ layer-rule {
 
 //───────────────────────────────────────────────────(KEYBINDS)───//
 binds {
-    //────(SYSTEM)────//
-    F1                              repeat=false { show-hotkey-overlay; }
-    SUPER+ALT+R                     repeat=false { spawn-sh "niri msg action reload-config && notify-send 'Niri config.kdl Reloaded'"; }
-    SUPER+ALT+L                     repeat=false hotkey-overlay-title="Lockscreen" { spawn-sh "loginctl lock-sessions"; }
-    CTRL+ALT+DELETE                 repeat=false { quit; }
-    SUPER+RETURN                    repeat=false { spawn "ghostty"; }
-    SUPER+SHIFT+RETURN              repeat=false { spawn-sh "nemo || yazi"; }
-    SUPER+SPACE                     repeat=false { spawn-sh "noctalia msg panel-toggle launcher"; }
-    SUPER+BACKSPACE                 repeat=false { spawn-sh "noctalia msg panel-toggle control-center"; }
-    // SUPER+RETURN                    repeat=false { spawn-sh "noctalia msg settings-toggle"; }
-    SUPER+P                         repeat=false { spawn-sh "pgrep -x hyprpicker >/dev/null || hyprpicker"; }
-    SUPER+O                         repeat=false { toggle-overview; }
-    SUPER+Q                         repeat=false { close-window; }
-    SUPER+SHIFT+Q                   repeat=false { spawn-sh "niri msg -j focused-window | jq -r '.pid // empty' | xargs -r kill -9"; }
-    SUPER+T                         repeat=false allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
-    //────(FOCUS)────//
-    SUPER+A                         { focus-column-left; }
-    SUPER+D                         { focus-column-right; }
-    SUPER+W                         { focus-window-up; }
-    SUPER+S                         { focus-window-down; }
-    //────(SCROLL)────//
-    SUPER+WHEELSCROLLUP             { focus-workspace-up; }
-    SUPER+WHEELSCROLLDOWN           { focus-workspace-down; }
-    SUPER+WHEELSCROLLLEFT           { focus-column-left; }
-    SUPER+WHEELSCROLLRIGHT          { focus-column-right; }
-    //────(MOVE)────//
-    SUPER+CTRL+A                    { move-column-left; }
-    SUPER+CTRL+D                    { move-column-right; }
-    SUPER+CTRL+W                    { move-column-to-workspace-up; }
-    SUPER+CTRL+S                    { move-column-to-workspace-down; }
-    SUPER+CTRL+Q                    { move-column-to-first; }
-    SUPER+CTRL+E                    { move-column-to-last; }
-    //────(LAYOUT)────//
-    SUPER+R                         { switch-preset-column-width; }
-    SUPER+SHIFT+R                   { switch-preset-window-height; }
-    SUPER+CTRL+R                    { reset-window-height; }
-    SUPER+MINUS                     { set-column-width "-10%"; }
-    SUPER+EQUAL                     { set-column-width "+10%"; }
-    SUPER+SHIFT+MINUS               { set-window-height "-10%"; }
-    SUPER+SHIFT+EQUAL               { set-window-height "+10%"; }
-    SUPER+F                         { maximize-column; }
-    SUPER+SHIFT+F                   { fullscreen-window; }
-    SUPER+M                         { maximize-window-to-edges; }
-    SUPER+CTRL+F                    { expand-column-to-available-width; }
-    SUPER+C                         { center-column; }
-    SUPER+CTRL+C                    { center-visible-columns; }
-    SUPER+V                         { toggle-window-floating; }
-    SUPER+SHIFT+V                   { switch-focus-between-floating-and-tiling; }
-    //────(MONITORS)────//
-    SUPER+CTRL+SHIFT+W              { focus-monitor-up; }
-    SUPER+CTRL+SHIFT+A              { focus-monitor-left; }
-    SUPER+CTRL+SHIFT+S              { focus-monitor-down; }
-    SUPER+CTRL+SHIFT+D              { focus-monitor-right; }
-    SUPER+ALT+SHIFT+A               { move-column-to-monitor-left; }
-    SUPER+ALT+SHIFT+D               { move-column-to-monitor-right; }
-    SUPER+ALT+SHIFT+W               { move-column-to-monitor-up; }
-    SUPER+ALT+SHIFT+S               { move-column-to-monitor-down; }
-    //────(WORKSPACE)────//
-    SUPER+SHIFT+W                   { focus-workspace-up; }
-    SUPER+SHIFT+S                   { focus-workspace-down; }
-    SUPER+ALT+W                     { move-column-to-workspace-up; }
-    SUPER+ALT+S                     { move-column-to-workspace-down; }
-    SUPER+SHIFT+COMMA               { move-workspace-up; }
-    SUPER+SHIFT+PERIOD              { move-workspace-down; }
-    SUPER+TAB                       { focus-workspace-previous; }
-    SUPER+G                         { toggle-column-tabbed-display; }
-    //────(INDEX)────//
-    SUPER+1                         { focus-workspace 1; }
-    SUPER+2                         { focus-workspace 2; }
-    SUPER+3                         { focus-workspace 3; }
-    SUPER+4                         { focus-workspace 4; }
-    SUPER+5                         { focus-workspace 5; }
-    SUPER+6                         { focus-workspace 6; }
-    SUPER+7                         { focus-workspace 7; }
-    SUPER+8                         { focus-workspace 8; }
-    SUPER+9                         { focus-workspace 9; }
-    SUPER+CTRL+1                    { move-column-to-workspace 1; }
-    SUPER+CTRL+2                    { move-column-to-workspace 2; }
-    SUPER+CTRL+3                    { move-column-to-workspace 3; }
-    SUPER+CTRL+4                    { move-column-to-workspace 4; }
-    SUPER+CTRL+5                    { move-column-to-workspace 5; }
-    SUPER+CTRL+6                    { move-column-to-workspace 6; }
-    SUPER+CTRL+7                    { move-column-to-workspace 7; }
-    SUPER+CTRL+8                    { move-column-to-workspace 8; }
-    SUPER+CTRL+9                    { move-column-to-workspace 9; }
-    //────(HARDWARE)────//
-    XF86AudioRaiseVolume            allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+ -l 1.0"; }
-    XF86AudioLowerVolume            allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"; }
-    XF86AudioMute                   allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"; }
-    XF86AudioMicMute                allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
-    XF86AudioPlay                   allow-when-locked=true { spawn-sh "playerctl -a play-pause"; }
-    XF86AudioStop                   allow-when-locked=true { spawn-sh "playerctl -a stop"; }
-    XF86AudioPrev                   allow-when-locked=true { spawn-sh "playerctl -a previous"; }
-    XF86AudioNext                   allow-when-locked=true { spawn-sh "playerctl -a next"; }
-    XF86MonBrightnessUp             allow-when-locked=true { spawn-sh "brightnessctl --quiet set 10%+"; }
-    XF86MonBrightnessDown           allow-when-locked=true { spawn-sh "brightnessctl --quiet set 10%-"; }
-    XF86KbdBrightnessUp             allow-when-locked=true { spawn-sh "brightnessctl --quiet --device '*::kbd_backlight' set 10%+"; }
-    XF86KbdBrightnessDown           allow-when-locked=true { spawn-sh "brightnessctl --quiet --device '*::kbd_backlight' set 10%-"; }
-    CTRL+XF86PowerOff               allow-when-locked=true { spawn-sh "systemctl suspend"; }
-    ALT+XF86PowerOff                allow-when-locked=true { spawn-sh "systemctl reboot"; }
-    XF86PowerOff                    allow-when-locked=true { spawn-sh "systemctl poweroff"; }
+    //────(SYSTEM & SHELL)────//
+    F1                          repeat=false { show-hotkey-overlay; }
+    SUPER+O                     repeat=false { toggle-overview; }
+    SUPER+T                     repeat=false allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+    SUPER+ESCAPE                repeat=false hotkey-overlay-title="Lock Screen" { spawn-sh "loginctl lock-session"; }
+    SUPER+CTRL+SHIFT+R          repeat=false hotkey-overlay-title="Reload Niri Config" { spawn-sh "niri msg action reload-config && notify-send 'Niri' 'Config reloaded'"; }
+    CTRL+ALT+BACKSPACE          repeat=false hotkey-overlay-title="Session Menu" { spawn-sh "noctalia msg panel-toggle session"; }
+    CTRL+ALT+DELETE             repeat=false { quit; }
+    SUPER+RETURN                repeat=false hotkey-overlay-title="Terminal (Ghostty)" { spawn "ghostty"; }
+    SUPER+SHIFT+RETURN          repeat=false hotkey-overlay-title="File Manager" { spawn-sh "command -v nautilus >/dev/null && nautilus || ghostty -e yazi"; }
+    SUPER+SPACE                 repeat=false hotkey-overlay-title="App Launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
+    SUPER+BACKSPACE             repeat=false hotkey-overlay-title="Control Center" { spawn-sh "noctalia msg panel-toggle control-center"; }
+    SUPER+COMMA                 repeat=false hotkey-overlay-title="Noctalia Settings" { spawn-sh "noctalia msg settings-toggle"; }
+    //────(WINDOW STATE)────//
+    SUPER+Q                     repeat=false { close-window; }
+    SUPER+SHIFT+Q               repeat=false hotkey-overlay-title="Force Kill Window" { spawn-sh "niri msg -j focused-window | jq -r '.pid // empty' | xargs -r kill -9"; }
+    SUPER+V                     { toggle-window-floating; }
+    SUPER+SHIFT+V               { switch-focus-between-floating-and-tiling; }
+    SUPER+G                     { toggle-column-tabbed-display; }
+    SUPER+F                     { maximize-column; }
+    SUPER+SHIFT+F               { fullscreen-window; }
+    SUPER+M                     { maximize-window-to-edges; }
+    SUPER+CTRL+F                { expand-column-to-available-width; }
+    SUPER+C                     { center-column; }
+    SUPER+CTRL+C                { center-visible-columns; }
+    //────(1. SUPER = FOCUS)────//
+    SUPER+A                     { focus-column-left; }
+    SUPER+D                     { focus-column-right; }
+    SUPER+W                     { focus-window-or-workspace-up; }
+    SUPER+S                     { focus-window-or-workspace-down; }
+    SUPER+LEFT                  { focus-column-left; }
+    SUPER+RIGHT                 { focus-column-right; }
+    SUPER+UP                    { focus-window-or-workspace-up; }
+    SUPER+DOWN                  { focus-window-or-workspace-down; }
+    SUPER+TAB                   { focus-workspace-previous; }
+    SUPER+1                     { focus-workspace 1; }
+    SUPER+2                     { focus-workspace 2; }
+    SUPER+3                     { focus-workspace 3; }
+    SUPER+4                     { focus-workspace 4; }
+    SUPER+5                     { focus-workspace 5; }
+    SUPER+6                     { focus-workspace 6; }
+    SUPER+7                     { focus-workspace 7; }
+    SUPER+8                     { focus-workspace 8; }
+    SUPER+9                     { focus-workspace 9; }
+    //────(2. SUPER + CTRL = MOVE)────//
+    SUPER+CTRL+A                { move-column-left; }
+    SUPER+CTRL+D                { move-column-right; }
+    SUPER+CTRL+W                { move-window-up-or-to-workspace-up; }
+    SUPER+CTRL+S                { move-window-down-or-to-workspace-down; }
+    SUPER+CTRL+LEFT             { move-column-left; }
+    SUPER+CTRL+RIGHT            { move-column-right; }
+    SUPER+CTRL+UP               { move-window-up-or-to-workspace-up; }
+    SUPER+CTRL+DOWN             { move-window-down-or-to-workspace-down; }
+    SUPER+CTRL+Q                { consume-or-expel-window-left; }
+    SUPER+CTRL+E                { consume-or-expel-window-right; }
+    SUPER+CTRL+HOME             { move-column-to-first; }
+    SUPER+CTRL+END              { move-column-to-last; }
+    SUPER+CTRL+1                { move-column-to-workspace 1; }
+    SUPER+CTRL+2                { move-column-to-workspace 2; }
+    SUPER+CTRL+3                { move-column-to-workspace 3; }
+    SUPER+CTRL+4                { move-column-to-workspace 4; }
+    SUPER+CTRL+5                { move-column-to-workspace 5; }
+    SUPER+CTRL+6                { move-column-to-workspace 6; }
+    SUPER+CTRL+7                { move-column-to-workspace 7; }
+    SUPER+CTRL+8                { move-column-to-workspace 8; }
+    SUPER+CTRL+9                { move-column-to-workspace 9; }
+    //────(3. SUPER + SHIFT = BOUNDARY JUMPS)────//
+    SUPER+SHIFT+W               { focus-workspace-up; }
+    SUPER+SHIFT+S               { focus-workspace-down; }
+    SUPER+SHIFT+A               { focus-monitor-left; }
+    SUPER+SHIFT+D               { focus-monitor-right; }
+    SUPER+SHIFT+UP              { focus-workspace-up; }
+    SUPER+SHIFT+DOWN            { focus-workspace-down; }
+    SUPER+SHIFT+LEFT            { focus-monitor-left; }
+    SUPER+SHIFT+RIGHT           { focus-monitor-right; }
+    SUPER+CTRL+SHIFT+W          { move-column-to-workspace-up; }
+    SUPER+CTRL+SHIFT+S          { move-column-to-workspace-down; }
+    SUPER+CTRL+SHIFT+A          { move-column-to-monitor-left; }
+    SUPER+CTRL+SHIFT+D          { move-column-to-monitor-right; }
+    SUPER+SHIFT+COMMA           { move-workspace-up; }
+    SUPER+SHIFT+PERIOD          { move-workspace-down; }
+    //────(4. SUPER + ALT = SIZING & PRESETS)────//
+    SUPER+ALT+R                 { switch-preset-column-width; }
+    SUPER+ALT+SHIFT+R           { switch-preset-column-width-back; }
+    SUPER+ALT+CTRL+R            { switch-preset-window-height; }
+    SUPER+ALT+BACKSPACE         { reset-window-height; }
+    SUPER+ALT+Q                 { consume-window-into-column; }
+    SUPER+ALT+E                 { expel-window-from-column; }
+    SUPER+ALT+MINUS             { set-column-width "-10%"; }
+    SUPER+ALT+EQUAL             { set-column-width "+10%"; }
+    SUPER+ALT+SHIFT+MINUS       { set-window-height "-10%"; }
+    SUPER+ALT+SHIFT+EQUAL       { set-window-height "+10%"; }
+    //────(MOUSE & TOUCHPAD SCROLL)────//
+    SUPER+MOUSEMIDDLE           repeat=false { toggle-overview; }
+    SUPER+WHEELSCROLLUP         cooldown-ms=150 { focus-column-left; }
+    SUPER+WHEELSCROLLDOWN       cooldown-ms=150 { focus-column-right; }
+    SUPER+WHEELSCROLLLEFT       cooldown-ms=150 { focus-column-left; }
+    SUPER+WHEELSCROLLRIGHT      cooldown-ms=150 { focus-column-right; }
+    SUPER+SHIFT+WHEELSCROLLUP   cooldown-ms=150 { focus-workspace-up; }
+    SUPER+SHIFT+WHEELSCROLLDOWN cooldown-ms=150 { focus-workspace-down; }
     //────(SCREENSHOTS)────//
-    PRINT                           { screenshot-screen; }
-    ALT+PRINT                       { screenshot-window; }
-    CTRL+PRINT                      { screenshot; }
+    PRINT                       repeat=false { screenshot; }
+    SHIFT+PRINT                 repeat=false { screenshot-screen; }
+    ALT+PRINT                   repeat=false { screenshot-window; }
+    //────(HARDWARE & MEDIA)────//
+    XF86AudioRaiseVolume        allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+ -l 1.0"; }
+    XF86AudioLowerVolume        allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"; }
+    XF86AudioMute               allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"; }
+    XF86AudioMicMute            allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
+    XF86AudioPlay               allow-when-locked=true { spawn-sh "playerctl -a play-pause"; }
+    XF86AudioStop               allow-when-locked=true { spawn-sh "playerctl -a stop"; }
+    XF86AudioPrev               allow-when-locked=true { spawn-sh "playerctl -a previous"; }
+    XF86AudioNext               allow-when-locked=true { spawn-sh "playerctl -a next"; }
+    XF86MonBrightnessUp         allow-when-locked=true { spawn-sh "brightnessctl -q set 10%+"; }
+    XF86MonBrightnessDown       allow-when-locked=true { spawn-sh "brightnessctl -q set 10%-"; }
+    XF86KbdBrightnessUp         allow-when-locked=true { spawn-sh "brightnessctl -q --device '*::kbd_backlight' set 10%+"; }
+    XF86KbdBrightnessDown       allow-when-locked=true { spawn-sh "brightnessctl -q --device '*::kbd_backlight' set 10%-"; }
+    XF86PowerOff                allow-when-locked=true { spawn-sh "systemctl poweroff"; }
+    CTRL+XF86PowerOff           allow-when-locked=true { spawn-sh "systemctl suspend"; }
+    ALT+XF86PowerOff            allow-when-locked=true { spawn-sh "systemctl reboot"; }
 }
 
-//────────────────────────────────────────────────────────(DEV)───//
+//──────────────────────────────────────────────────────(DEBUG)───//
 debug {
     honor-xdg-activation-with-invalid-serial
 }
-
-include "noctalia.kdl"
