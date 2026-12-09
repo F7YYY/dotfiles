@@ -284,7 +284,10 @@
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
-[oh-my-zsh]
-	git-commit-alias = 
+#[oh-my-bash]
+#	git-commit-alias = 
+#[oh-my-zsh]
+#	git-commit-alias = 
 [gpg]
 	format = ssh
+
