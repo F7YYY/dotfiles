@@ -1,6 +1,6 @@
 {
     "AutoStart": {
-        "enabled": true,
+        "enabled": false,
         "start_minimized": true
     },
     "Client": {

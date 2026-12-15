@@ -13,34 +13,34 @@
 -- Lua ever runs.
 local P = {
   surface                   = '#000000',
-  surface_container_low     = '#0f0e0f',
-  surface_container         = '#151314',
-  surface_container_high    = '#1e1d1e',
-  on_surface                = '#e7e1e2',
-  on_surface_variant        = '#cdc4ca',
-  outline                   = '#978e94',
-  outline_variant           = '#4b454a',
+  surface_container_low     = '#100e0c',
+  surface_container         = '#151311',
+  surface_container_high    = '#1f1d1b',
+  on_surface                = '#e8e1de',
+  on_surface_variant        = '#d2c4ba',
+  outline                   = '#9b8e86',
+  outline_variant           = '#4e453e',
   scrim                     = '#000000',
-  primary                   = '#d4c1d2',
-  on_primary                = '#392c39',
-  primary_container         = '#564856',
-  on_primary_container      = '#cab8c8',
-  secondary                 = '#cec3cb',
-  on_secondary              = '#352e34',
-  secondary_container       = '#4e474d',
-  on_secondary_container    = '#c0b5bd',
-  tertiary                  = '#e1bebf',
-  on_tertiary               = '#412b2c',
-  tertiary_container        = '#5f4647',
-  on_tertiary_container     = '#d7b5b6',
+  primary                   = '#e0c1a7',
+  on_primary                = '#402c1a',
+  primary_container         = '#705843',
+  on_primary_container      = '#f0d0b5',
+  secondary                 = '#d4c3b7',
+  on_secondary              = '#392e26',
+  secondary_container       = '#53473d',
+  on_secondary_container    = '#c6b5a9',
+  tertiary                  = '#c8c8a8',
+  on_tertiary               = '#31321b',
+  tertiary_container        = '#5d5e44',
+  on_tertiary_container     = '#d7d7b7',
   error                     = '#ffb4ab',
   on_error                  = '#690005',
   error_container           = '#93000a',
   on_error_container        = '#ffdad6',
   -- Terminal palette: used where a semantic hue matters (warn = yellow,
   -- added = green) and for :terminal buffers.
-  yellow                    = '#b8adb5',
-  green                     = '#d4c1d2',
+  yellow                    = '#ebd9cd',
+  green                     = '#e0c1a7',
 }
 
 ---------------------------------------------------------------------------
@@ -213,184 +213,184 @@ vim.g.colors_name = 'noctalia'
 ---------------------------------------------------------------------------
 -- Terminal colours (:terminal, Snacks terminal, lazygit float).
 ---------------------------------------------------------------------------
-vim.g.terminal_color_0  = '#4b454a'
+vim.g.terminal_color_0  = '#4e453e'
 vim.g.terminal_color_1  = '#ffb4ab'
-vim.g.terminal_color_2  = '#d4c1d2'
-vim.g.terminal_color_3  = '#b8adb5'
-vim.g.terminal_color_4  = '#e2bfb3'
-vim.g.terminal_color_5  = '#bec7d6'
-vim.g.terminal_color_6  = '#fcf0f8'
-vim.g.terminal_color_7  = '#cdc4ca'
-vim.g.terminal_color_8  = '#978e94'
+vim.g.terminal_color_2  = '#e0c1a7'
+vim.g.terminal_color_3  = '#ebd9cd'
+vim.g.terminal_color_4  = '#c8c8a8'
+vim.g.terminal_color_5  = '#e4bdbe'
+vim.g.terminal_color_6  = '#bdada2'
+vim.g.terminal_color_7  = '#d2c4ba'
+vim.g.terminal_color_8  = '#9b8e86'
 vim.g.terminal_color_9  = '#ffcbc5'
-vim.g.terminal_color_10 = '#e9d0e8'
-vim.g.terminal_color_11 = '#cbbcc8'
-vim.g.terminal_color_12 = '#f7d0af'
-vim.g.terminal_color_13 = '#cad8ee'
-vim.g.terminal_color_14 = '#ffffff'
-vim.g.terminal_color_15 = '#e7e1e2'
+vim.g.terminal_color_10 = '#fad0ab'
+vim.g.terminal_color_11 = '#ffe9db'
+vim.g.terminal_color_12 = '#d9daad'
+vim.g.terminal_color_13 = '#ecceeb'
+vim.g.terminal_color_14 = '#d2bcad'
+vim.g.terminal_color_15 = '#e8e1de'
 
 ---------------------------------------------------------------------------
 -- Core editor chrome.
 ---------------------------------------------------------------------------
-hi('Normal',        { fg = '#e7e1e2', bg = '#000000' })
-hi('NormalNC',      { fg = '#e7e1e2', bg = '#000000' })
-hi('NormalFloat',   { fg = '#e7e1e2', bg = '#1e1d1e' })
-hi('FloatBorder',   { fg = '#978e94',     bg = '#1e1d1e' })
-hi('FloatTitle',    { fg = '#392c39',  bg = '#d4c1d2', bold = true })
-hi('WinBar',        { fg = '#e7e1e2',  bg = '#000000', bold = true })
-hi('WinBarNC',      { fg = '#cdc4ca', bg = '#000000' })
-hi('MsgArea',       { fg = '#e7e1e2' })
-hi('ModeMsg',       { fg = '#d4c1d2', bold = true })
-hi('SpecialKey',    { fg = '#978e94' })
-hi('Conceal',       { fg = '#cdc4ca' })
-hi('WildMenu',      { fg = '#cab8c8', bg = '#564856' })
+hi('Normal',        { fg = '#e8e1de', bg = '#000000' })
+hi('NormalNC',      { fg = '#e8e1de', bg = '#000000' })
+hi('NormalFloat',   { fg = '#e8e1de', bg = '#1f1d1b' })
+hi('FloatBorder',   { fg = '#9b8e86',     bg = '#1f1d1b' })
+hi('FloatTitle',    { fg = '#402c1a',  bg = '#e0c1a7', bold = true })
+hi('WinBar',        { fg = '#e8e1de',  bg = '#000000', bold = true })
+hi('WinBarNC',      { fg = '#d2c4ba', bg = '#000000' })
+hi('MsgArea',       { fg = '#e8e1de' })
+hi('ModeMsg',       { fg = '#e0c1a7', bold = true })
+hi('SpecialKey',    { fg = '#9b8e86' })
+hi('Conceal',       { fg = '#d2c4ba' })
+hi('WildMenu',      { fg = '#f0d0b5', bg = '#705843' })
 
 ---------------------------------------------------------------------------
 -- Legacy syntax (used when Tree-sitter / LSP aren't loaded).
 ---------------------------------------------------------------------------
-hi('Comment',       { fg = '#cdc4ca', italic = true })
+hi('Comment',       { fg = '#d2c4ba', italic = true })
 
-hi('Constant',      { fg = '#d4c1d2' })
-hi('String',        { fg = '#d4c1d2' })
-hi('Character',     { fg = '#d4c1d2' })
-hi('Number',        { fg = '#e1bebf' })
-hi('Boolean',       { fg = '#e1bebf' })
-hi('Float',         { fg = '#e1bebf' })
-hi('Identifier',    { fg = '#e7e1e2' })
-hi('Function',      { fg = '#cec3cb' })
-hi('Statement',     { fg = '#cec3cb' })
-hi('Conditional',   { fg = '#cec3cb' })
-hi('Repeat',        { fg = '#cec3cb' })
-hi('Label',         { fg = '#cec3cb' })
-hi('Operator',      { fg = '#cdc4ca' })
-hi('Keyword',       { fg = '#cec3cb' })
+hi('Constant',      { fg = '#e0c1a7' })
+hi('String',        { fg = '#e0c1a7' })
+hi('Character',     { fg = '#e0c1a7' })
+hi('Number',        { fg = '#c8c8a8' })
+hi('Boolean',       { fg = '#c8c8a8' })
+hi('Float',         { fg = '#c8c8a8' })
+hi('Identifier',    { fg = '#e8e1de' })
+hi('Function',      { fg = '#d4c3b7' })
+hi('Statement',     { fg = '#d4c3b7' })
+hi('Conditional',   { fg = '#d4c3b7' })
+hi('Repeat',        { fg = '#d4c3b7' })
+hi('Label',         { fg = '#d4c3b7' })
+hi('Operator',      { fg = '#d2c4ba' })
+hi('Keyword',       { fg = '#d4c3b7' })
 hi('Exception',     { fg = '#ffb4ab' })
-hi('PreProc',       { fg = '#e1bebf' })
-hi('Include',       { fg = '#e1bebf' })
-hi('Define',        { fg = '#e1bebf' })
-hi('Macro',         { fg = '#e1bebf' })
-hi('PreCondit',     { fg = '#e1bebf' })
-hi('Type',          { fg = '#e1bebf' })
-hi('StorageClass',  { fg = '#e1bebf' })
-hi('Structure',     { fg = '#e1bebf' })
-hi('Typedef',       { fg = '#e1bebf' })
-hi('Special',       { fg = '#cec3cb' })
-hi('SpecialChar',   { fg = '#cec3cb' })
-hi('Tag',           { fg = '#d4c1d2' })
-hi('Delimiter',     { fg = '#cdc4ca' })
-hi('SpecialComment',{ fg = '#cdc4ca', italic = true })
+hi('PreProc',       { fg = '#c8c8a8' })
+hi('Include',       { fg = '#c8c8a8' })
+hi('Define',        { fg = '#c8c8a8' })
+hi('Macro',         { fg = '#c8c8a8' })
+hi('PreCondit',     { fg = '#c8c8a8' })
+hi('Type',          { fg = '#c8c8a8' })
+hi('StorageClass',  { fg = '#c8c8a8' })
+hi('Structure',     { fg = '#c8c8a8' })
+hi('Typedef',       { fg = '#c8c8a8' })
+hi('Special',       { fg = '#d4c3b7' })
+hi('SpecialChar',   { fg = '#d4c3b7' })
+hi('Tag',           { fg = '#e0c1a7' })
+hi('Delimiter',     { fg = '#d2c4ba' })
+hi('SpecialComment',{ fg = '#d2c4ba', italic = true })
 hi('Debug',         { fg = '#ffb4ab' })
-hi('Underlined',    { fg = '#d4c1d2', underline = true })
+hi('Underlined',    { fg = '#e0c1a7', underline = true })
 hi('Error',         { fg = '#ffb4ab' })
-hi('Todo',          { fg = '#cab8c8', bg = '#564856', bold = true })
-hi('Title',         { fg = '#e7e1e2', bold = true })
-hi('Directory',     { fg = '#d4c1d2' })
+hi('Todo',          { fg = '#f0d0b5', bg = '#705843', bold = true })
+hi('Title',         { fg = '#e8e1de', bold = true })
+hi('Directory',     { fg = '#e0c1a7' })
 
 ---------------------------------------------------------------------------
 -- Selection, search, cursor.
 ---------------------------------------------------------------------------
-hi('Visual',        { fg = 'NONE',                                bg = '#564856' })
-hi('VisualNOS',     { fg = 'NONE',                                bg = '#564856' })
-hi('Search',        { fg = '#392c39',  bg = '#d4c1d2' })
-hi('IncSearch',     { fg = '#392c39',  bg = '#e1bebf' })
-hi('CurSearch',     { fg = '#392c39',  bg = '#d4c1d2' })
-hi('Substitute',    { fg = '#392c39',  bg = '#ffb4ab' })
-hi('MatchParen',    { fg = '#e1bebf',    bold = true })
-hi('Cursor',        { fg = '#000000',     bg = '#e7e1e2' })
-hi('CursorIM',      { fg = '#e7e1e2',  bg = '#000000' })
-hi('TermCursor',    { fg = '#000000',     bg = '#e7e1e2' })
-hi('CursorColumn',  { bg = '#151314' })
-hi('CursorLine',    { bg = '#151314' })
-hi('CursorLineNr',  { fg = '#d4c1d2',     bg = '#151314', bold = true })
-hi('lCursor',       { fg = '#d4c1d2',     bg = 'NONE', underline = true })
+hi('Visual',        { fg = 'NONE',                                bg = '#705843' })
+hi('VisualNOS',     { fg = 'NONE',                                bg = '#705843' })
+hi('Search',        { fg = '#402c1a',  bg = '#e0c1a7' })
+hi('IncSearch',     { fg = '#402c1a',  bg = '#c8c8a8' })
+hi('CurSearch',     { fg = '#402c1a',  bg = '#e0c1a7' })
+hi('Substitute',    { fg = '#402c1a',  bg = '#ffb4ab' })
+hi('MatchParen',    { fg = '#c8c8a8',    bold = true })
+hi('Cursor',        { fg = '#000000',     bg = '#e8e1de' })
+hi('CursorIM',      { fg = '#e8e1de',  bg = '#000000' })
+hi('TermCursor',    { fg = '#000000',     bg = '#e8e1de' })
+hi('CursorColumn',  { bg = '#151311' })
+hi('CursorLine',    { bg = '#151311' })
+hi('CursorLineNr',  { fg = '#e0c1a7',     bg = '#151311', bold = true })
+hi('lCursor',       { fg = '#e0c1a7',     bg = 'NONE', underline = true })
 
 ---------------------------------------------------------------------------
 -- Line numbers, signs, gutters.
 ---------------------------------------------------------------------------
-hi('LineNr',        { fg = '#978e94' })
-hi('LineNrAbove',   { fg = '#4b454a' })
-hi('LineNrBelow',   { fg = '#4b454a' })
-hi('SignColumn',    { fg = '#cdc4ca', bg = 'NONE' })
-hi('SignAdd',       { fg = '#d4c1d2' })
-hi('SignChange',    { fg = '#b8adb5' })
+hi('LineNr',        { fg = '#9b8e86' })
+hi('LineNrAbove',   { fg = '#4e453e' })
+hi('LineNrBelow',   { fg = '#4e453e' })
+hi('SignColumn',    { fg = '#d2c4ba', bg = 'NONE' })
+hi('SignAdd',       { fg = '#e0c1a7' })
+hi('SignChange',    { fg = '#ebd9cd' })
 hi('SignDelete',    { fg = '#ffb4ab' })
-hi('FoldColumn',    { fg = '#cdc4ca' })
-hi('Folded',        { fg = '#cdc4ca', bg = '#0f0e0f' })
+hi('FoldColumn',    { fg = '#d2c4ba' })
+hi('Folded',        { fg = '#d2c4ba', bg = '#100e0c' })
 
 ---------------------------------------------------------------------------
 -- Statusline, tabline, window chrome.
 ---------------------------------------------------------------------------
-hi('StatusLine',    { fg = '#cdc4ca', bg = '#151314' })
-hi('StatusLineNC',  { fg = '#978e94',             bg = '#0f0e0f' })
-hi('WinSeparator',  { fg = '#4b454a', bg = '#000000' })
-hi('VertSplit',     { fg = '#4b454a' })
-hi('TabLine',       { fg = '#978e94',             bg = '#0f0e0f' })
-hi('TabLineFill',   { bg = '#0f0e0f' })
-hi('TabLineSel',    { fg = '#392c39', bg = '#d4c1d2', bold = true })
-hi('ColorColumn',   { bg = '#151314' })
-hi('QuickFixLine',  { bg = '#564856', bold = true })
-hi('FoldLine',      { bg = '#151314' })
+hi('StatusLine',    { fg = '#d2c4ba', bg = '#151311' })
+hi('StatusLineNC',  { fg = '#9b8e86',             bg = '#100e0c' })
+hi('WinSeparator',  { fg = '#4e453e', bg = '#000000' })
+hi('VertSplit',     { fg = '#4e453e' })
+hi('TabLine',       { fg = '#9b8e86',             bg = '#100e0c' })
+hi('TabLineFill',   { bg = '#100e0c' })
+hi('TabLineSel',    { fg = '#402c1a', bg = '#e0c1a7', bold = true })
+hi('ColorColumn',   { bg = '#151311' })
+hi('QuickFixLine',  { bg = '#705843', bold = true })
+hi('FoldLine',      { bg = '#151311' })
 
 ---------------------------------------------------------------------------
 -- Misc editor chrome (whitespace / consec / conceal).
 ---------------------------------------------------------------------------
-hi('Whitespace',    { fg = '#4b454a' })
-hi('NonText',       { fg = '#4b454a' })
-hi('EndOfBuffer',   { fg = '#978e94' })
-hi('ConcealLevel1', { fg = '#e7e1e2', bg = 'NONE' })
-hi('ConcealLevel2', { fg = '#e1bebf', bg = 'NONE' })
-hi('ConcealLevel3', { fg = '#cec3cb', bg = 'NONE' })
+hi('Whitespace',    { fg = '#4e453e' })
+hi('NonText',       { fg = '#4e453e' })
+hi('EndOfBuffer',   { fg = '#9b8e86' })
+hi('ConcealLevel1', { fg = '#e8e1de', bg = 'NONE' })
+hi('ConcealLevel2', { fg = '#c8c8a8', bg = 'NONE' })
+hi('ConcealLevel3', { fg = '#d4c3b7', bg = 'NONE' })
 
 ---------------------------------------------------------------------------
 -- Diff.
 ---------------------------------------------------------------------------
-hi('DiffAdd',       { bg = '#564856' })
-hi('DiffChange',    { bg = '#4e474d' })
+hi('DiffAdd',       { bg = '#705843' })
+hi('DiffChange',    { bg = '#53473d' })
 hi('DiffDelete',    { fg = '#ffb4ab',          bg = '#93000a' })
-hi('DiffText',      { bg = '#5f4647', bold = true })
-hi('Added',         { fg = '#d4c1d2' })
-hi('Changed',       { fg = '#b8adb5' })
+hi('DiffText',      { bg = '#5d5e44', bold = true })
+hi('Added',         { fg = '#e0c1a7' })
+hi('Changed',       { fg = '#ebd9cd' })
 hi('Removed',       { fg = '#ffb4ab' })
 
 ---------------------------------------------------------------------------
 -- Messages.
 ---------------------------------------------------------------------------
 hi('ErrorMsg',      { fg = '#ffdad6',       bg = '#93000a' })
-hi('WarningMsg',    { fg = '#d7b5b6',    bg = '#5f4647' })
-hi('MoreMsg',       { fg = '#d4c1d2', bold = true })
-hi('Question',      { fg = '#cec3cb', bold = true })
-hi('InfoMsg',       { fg = '#e7e1e2',               bg = '#151314' })
+hi('WarningMsg',    { fg = '#d7d7b7',    bg = '#5d5e44' })
+hi('MoreMsg',       { fg = '#e0c1a7', bold = true })
+hi('Question',      { fg = '#d4c3b7', bold = true })
+hi('InfoMsg',       { fg = '#e8e1de',               bg = '#151311' })
 
 ---------------------------------------------------------------------------
 -- Completion menu (nvim-cmp, native pum, blink.cmp).
 ---------------------------------------------------------------------------
-hi('Pmenu',         { fg = '#e7e1e2',               bg = '#151314' })
-hi('PmenuSel',      { fg = '#cab8c8',    bg = '#564856' })
-hi('PmenuBorder',   { fg = '#978e94',                  bg = '#151314' })
-hi('PmenuSbar',     { bg = '#1e1d1e' })
-hi('PmenuThumb',    { bg = '#978e94' })
-hi('PmenuKind',     { fg = '#e1bebf' })
-hi('PmenuKindSel',  { fg = '#d4c1d2', bold = true })
-hi('PmenuExtra',    { fg = '#cdc4ca' })
-hi('PmenuExtraSel', { fg = '#cdc4ca' })
-hi('PmenuMatch',    { fg = '#d4c1d2', bold = true })
-hi('PmenuMatchSel', { fg = '#d4c1d2', bold = true })
+hi('Pmenu',         { fg = '#e8e1de',               bg = '#151311' })
+hi('PmenuSel',      { fg = '#f0d0b5',    bg = '#705843' })
+hi('PmenuBorder',   { fg = '#9b8e86',                  bg = '#151311' })
+hi('PmenuSbar',     { bg = '#1f1d1b' })
+hi('PmenuThumb',    { bg = '#9b8e86' })
+hi('PmenuKind',     { fg = '#c8c8a8' })
+hi('PmenuKindSel',  { fg = '#e0c1a7', bold = true })
+hi('PmenuExtra',    { fg = '#d2c4ba' })
+hi('PmenuExtraSel', { fg = '#d2c4ba' })
+hi('PmenuMatch',    { fg = '#e0c1a7', bold = true })
+hi('PmenuMatchSel', { fg = '#e0c1a7', bold = true })
 
 ---------------------------------------------------------------------------
 -- Spell & headings.
 ---------------------------------------------------------------------------
 hi('SpellBad',      { sp = '#ffb4ab', undercurl = true })
-hi('SpellCap',      { sp = '#e1bebf', undercurl = true })
-hi('SpellLocal',    { sp = '#cec3cb', undercurl = true })
-hi('SpellRare',     { sp = '#cdc4ca', undercurl = true })
-hi('Heading',       { fg = '#d4c1d2', bold = true })
-hi('Heading1',      { fg = '#d4c1d2',   bold = true })
-hi('Heading2',      { fg = '#d4c1d2' })
-hi('Heading3',      { fg = '#cec3cb' })
-hi('Heading4',      { fg = '#e1bebf' })
-hi('Heading5',      { fg = '#cdc4ca' })
-hi('Heading6',      { fg = '#cdc4ca', italic = true })
+hi('SpellCap',      { sp = '#c8c8a8', undercurl = true })
+hi('SpellLocal',    { sp = '#d4c3b7', undercurl = true })
+hi('SpellRare',     { sp = '#d2c4ba', undercurl = true })
+hi('Heading',       { fg = '#e0c1a7', bold = true })
+hi('Heading1',      { fg = '#e0c1a7',   bold = true })
+hi('Heading2',      { fg = '#e0c1a7' })
+hi('Heading3',      { fg = '#d4c3b7' })
+hi('Heading4',      { fg = '#c8c8a8' })
+hi('Heading5',      { fg = '#d2c4ba' })
+hi('Heading6',      { fg = '#d2c4ba', italic = true })
 
 ---------------------------------------------------------------------------
 -- Tree-sitter capture groups. LazyVim enables treesitter by default,
@@ -552,233 +552,233 @@ end
 -- Diagnostics.
 ---------------------------------------------------------------------------
 hi('DiagnosticError',                { fg = '#ffb4ab' })
-hi('DiagnosticWarn',                 { fg = '#b8adb5' })
-hi('DiagnosticInfo',                 { fg = '#cec3cb' })
-hi('DiagnosticHint',                 { fg = '#d4c1d2' })
-hi('DiagnosticOk',                   { fg = '#d4c1d2' })
-hi('DiagnosticUnnecessary',          { fg = '#978e94', italic = true })
+hi('DiagnosticWarn',                 { fg = '#ebd9cd' })
+hi('DiagnosticInfo',                 { fg = '#d4c3b7' })
+hi('DiagnosticHint',                 { fg = '#e0c1a7' })
+hi('DiagnosticOk',                   { fg = '#e0c1a7' })
+hi('DiagnosticUnnecessary',          { fg = '#9b8e86', italic = true })
 
 hi('DiagnosticVirtualTextError',     { fg = '#ffb4ab',    bg = '#93000a' })
-hi('DiagnosticVirtualTextWarn',      { fg = '#b8adb5', bg = '#151314' })
-hi('DiagnosticVirtualTextInfo',      { fg = '#cec3cb',bg = '#4e474d' })
-hi('DiagnosticVirtualTextHint',      { fg = '#d4c1d2',  bg = '#564856' })
-hi('DiagnosticVirtualTextOk',        { fg = '#d4c1d2', bold = true })
+hi('DiagnosticVirtualTextWarn',      { fg = '#ebd9cd', bg = '#151311' })
+hi('DiagnosticVirtualTextInfo',      { fg = '#d4c3b7',bg = '#53473d' })
+hi('DiagnosticVirtualTextHint',      { fg = '#e0c1a7',  bg = '#705843' })
+hi('DiagnosticVirtualTextOk',        { fg = '#e0c1a7', bold = true })
 
 hi('DiagnosticSignError',            { fg = '#ffb4ab' })
-hi('DiagnosticSignWarn',             { fg = '#b8adb5' })
-hi('DiagnosticSignInfo',             { fg = '#cec3cb' })
-hi('DiagnosticSignHint',             { fg = '#d4c1d2' })
-hi('DiagnosticSignOk',               { fg = '#d4c1d2' })
+hi('DiagnosticSignWarn',             { fg = '#ebd9cd' })
+hi('DiagnosticSignInfo',             { fg = '#d4c3b7' })
+hi('DiagnosticSignHint',             { fg = '#e0c1a7' })
+hi('DiagnosticSignOk',               { fg = '#e0c1a7' })
 
 hi('DiagnosticFloatingError',        { fg = '#ffb4ab',    bg = '#93000a' })
-hi('DiagnosticFloatingWarn',         { fg = '#b8adb5', bg = '#151314' })
-hi('DiagnosticFloatingInfo',         { fg = '#cec3cb',bg = '#4e474d' })
-hi('DiagnosticFloatingHint',         { fg = '#d4c1d2',  bg = '#564856' })
-hi('DiagnosticFloatingOk',           { fg = '#d4c1d2',  bg = '#564856' })
+hi('DiagnosticFloatingWarn',         { fg = '#ebd9cd', bg = '#151311' })
+hi('DiagnosticFloatingInfo',         { fg = '#d4c3b7',bg = '#53473d' })
+hi('DiagnosticFloatingHint',         { fg = '#e0c1a7',  bg = '#705843' })
+hi('DiagnosticFloatingOk',           { fg = '#e0c1a7',  bg = '#705843' })
 
 hi('DiagnosticUnderlineError',       { sp = '#ffb4ab', undercurl = true })
-hi('DiagnosticUnderlineWarn',        { sp = '#b8adb5', undercurl = true })
-hi('DiagnosticUnderlineInfo',        { sp = '#cec3cb', undercurl = true })
-hi('DiagnosticUnderlineHint',        { sp = '#d4c1d2', undercurl = true })
-hi('DiagnosticUnderlineOk',          { sp = '#d4c1d2', undercurl = true })
-hi('DiagnosticUnderlineUnnecessary', { sp = '#978e94', undercurl = true })
-hi('DiagnosticDeprecated',           { sp = '#978e94', undercurl = true })
+hi('DiagnosticUnderlineWarn',        { sp = '#ebd9cd', undercurl = true })
+hi('DiagnosticUnderlineInfo',        { sp = '#d4c3b7', undercurl = true })
+hi('DiagnosticUnderlineHint',        { sp = '#e0c1a7', undercurl = true })
+hi('DiagnosticUnderlineOk',          { sp = '#e0c1a7', undercurl = true })
+hi('DiagnosticUnderlineUnnecessary', { sp = '#9b8e86', undercurl = true })
+hi('DiagnosticDeprecated',           { sp = '#9b8e86', undercurl = true })
 
 ---------------------------------------------------------------------------
 -- Lazy.nvim UI.
 ---------------------------------------------------------------------------
-hi('LazyNormal',        { fg = '#e7e1e2', bg = '#000000' })
-hi('LazyBorder',        { fg = '#978e94' })
-hi('LazyTitle',         { fg = '#392c39', bg = '#d4c1d2', bold = true })
-hi('LazySpecial',       { fg = '#e1bebf' })
-hi('LazyProp',          { fg = '#cec3cb' })
-hi('LazyComment',       { fg = '#cdc4ca', italic = true })
-hi('LazyH1',            { fg = '#d4c1d2', bold = true })
-hi('LazyH2',            { fg = '#cec3cb', bold = true })
-hi('LazyDim',           { fg = '#978e94' })
-hi('LazyButton',        { fg = '#d4c1d2' })
-hi('LazyButtonActive',  { fg = '#392c39', bg = '#d4c1d2', bold = true })
+hi('LazyNormal',        { fg = '#e8e1de', bg = '#000000' })
+hi('LazyBorder',        { fg = '#9b8e86' })
+hi('LazyTitle',         { fg = '#402c1a', bg = '#e0c1a7', bold = true })
+hi('LazySpecial',       { fg = '#c8c8a8' })
+hi('LazyProp',          { fg = '#d4c3b7' })
+hi('LazyComment',       { fg = '#d2c4ba', italic = true })
+hi('LazyH1',            { fg = '#e0c1a7', bold = true })
+hi('LazyH2',            { fg = '#d4c3b7', bold = true })
+hi('LazyDim',           { fg = '#9b8e86' })
+hi('LazyButton',        { fg = '#e0c1a7' })
+hi('LazyButtonActive',  { fg = '#402c1a', bg = '#e0c1a7', bold = true })
 
 ---------------------------------------------------------------------------
 -- Snacks (dashboard / picker / notifier). LazyVim ships Snacks by default.
 ---------------------------------------------------------------------------
-hi('SnacksNormal',                   { fg = '#e7e1e2', bg = '#1e1d1e' })
-hi('SnacksBorder',                   { fg = '#978e94', bg = '#1e1d1e' })
-hi('SnacksTitle',                    { fg = '#392c39', bg = '#d4c1d2', bold = true })
+hi('SnacksNormal',                   { fg = '#e8e1de', bg = '#1f1d1b' })
+hi('SnacksBorder',                   { fg = '#9b8e86', bg = '#1f1d1b' })
+hi('SnacksTitle',                    { fg = '#402c1a', bg = '#e0c1a7', bold = true })
 hi('SnacksBackdrop',                 { fg = 'NONE',                               bg = '#000000' })
-hi('SnacksWinSelect',                { fg = 'NONE',                               bg = '#564856' })
-hi('SnacksWinSelectNC',              { fg = 'NONE',                               bg = '#564856' })
+hi('SnacksWinSelect',                { fg = 'NONE',                               bg = '#705843' })
+hi('SnacksWinSelectNC',              { fg = 'NONE',                               bg = '#705843' })
 
-hi('SnacksDashboardNormal',          { fg = '#e7e1e2', bg = '#000000' })
-hi('SnacksDashboardHeader',          { fg = '#d4c1d2', bold = true })
-hi('SnacksDashboardFooter',          { fg = '#cdc4ca' })
-hi('SnacksDashboardIcon',            { fg = '#cec3cb' })
-hi('SnacksDashboardSpecial',         { fg = '#e1bebf' })
+hi('SnacksDashboardNormal',          { fg = '#e8e1de', bg = '#000000' })
+hi('SnacksDashboardHeader',          { fg = '#e0c1a7', bold = true })
+hi('SnacksDashboardFooter',          { fg = '#d2c4ba' })
+hi('SnacksDashboardIcon',            { fg = '#d4c3b7' })
+hi('SnacksDashboardSpecial',         { fg = '#c8c8a8' })
 
-hi('SnacksPickerNormal',             { fg = '#e7e1e2', bg = '#000000' })
-hi('SnacksPickerBorder',             { fg = '#978e94', bg = '#000000' })
-hi('SnacksPickerTitle',              { fg = '#392c39', bg = '#d4c1d2', bold = true })
-hi('SnacksPickerPreview',            { fg = '#cdc4ca', bg = '#151314' })
-hi('SnacksPickerPreviewBorder',      { fg = '#4b454a', bg = '#151314' })
-hi('SnacksPickerPreviewTitle',       { fg = '#352e34', bg = '#cec3cb', bold = true })
-hi('SnacksPickerMatch',              { fg = '#d4c1d2', bold = true })
-hi('SnacksPickerSelection',          { fg = '#cab8c8', bg = '#564856' })
-hi('SnacksPickerSelectionBorder',    { fg = '#d4c1d2' })
-hi('SnacksPickerCursor',             { fg = '#d4c1d2' })
-hi('SnacksPickerCursorLine',         { bg = '#151314' })
-hi('SnacksPickerListCursorLine',     { bg = '#151314' })
-hi('SnacksPickerDir',                { fg = '#d4c1d2' })
-hi('SnacksPickerPath',               { fg = '#e7e1e2' })
-hi('SnacksPickerReadonly',           { fg = '#cdc4ca' })
-hi('SnacksPickerBufferHid',          { fg = '#978e94' })
-hi('SnacksPickerBufferVisible',      { fg = '#e1bebf' })
-hi('SnacksPickerIndicator',          { fg = '#e1bebf' })
-hi('SnacksPickerScrollFloat',        { bg = '#151314' })
-hi('SnacksPickerScrollFloatBorder',  { fg = '#4b454a' })
+hi('SnacksPickerNormal',             { fg = '#e8e1de', bg = '#000000' })
+hi('SnacksPickerBorder',             { fg = '#9b8e86', bg = '#000000' })
+hi('SnacksPickerTitle',              { fg = '#402c1a', bg = '#e0c1a7', bold = true })
+hi('SnacksPickerPreview',            { fg = '#d2c4ba', bg = '#151311' })
+hi('SnacksPickerPreviewBorder',      { fg = '#4e453e', bg = '#151311' })
+hi('SnacksPickerPreviewTitle',       { fg = '#392e26', bg = '#d4c3b7', bold = true })
+hi('SnacksPickerMatch',              { fg = '#e0c1a7', bold = true })
+hi('SnacksPickerSelection',          { fg = '#f0d0b5', bg = '#705843' })
+hi('SnacksPickerSelectionBorder',    { fg = '#e0c1a7' })
+hi('SnacksPickerCursor',             { fg = '#e0c1a7' })
+hi('SnacksPickerCursorLine',         { bg = '#151311' })
+hi('SnacksPickerListCursorLine',     { bg = '#151311' })
+hi('SnacksPickerDir',                { fg = '#e0c1a7' })
+hi('SnacksPickerPath',               { fg = '#e8e1de' })
+hi('SnacksPickerReadonly',           { fg = '#d2c4ba' })
+hi('SnacksPickerBufferHid',          { fg = '#9b8e86' })
+hi('SnacksPickerBufferVisible',      { fg = '#c8c8a8' })
+hi('SnacksPickerIndicator',          { fg = '#c8c8a8' })
+hi('SnacksPickerScrollFloat',        { bg = '#151311' })
+hi('SnacksPickerScrollFloatBorder',  { fg = '#4e453e' })
 
-hi('SnacksIndent',                   { fg = '#4b454a' })
-hi('SnacksIndentScope',              { fg = '#d4c1d2' })
+hi('SnacksIndent',                   { fg = '#4e453e' })
+hi('SnacksIndentScope',              { fg = '#e0c1a7' })
 
-hi('SnacksNotifierNormal',           { fg = '#e7e1e2', bg = '#151314' })
-hi('SnacksNotifierBorder',           { fg = '#978e94' })
-hi('SnacksNotifierTitle',            { fg = '#d4c1d2', bold = true })
-hi('SnacksNotifierIconInfo',         { fg = '#cec3cb' })
-hi('SnacksNotifierIconWarn',         { fg = '#b8adb5' })
+hi('SnacksNotifierNormal',           { fg = '#e8e1de', bg = '#151311' })
+hi('SnacksNotifierBorder',           { fg = '#9b8e86' })
+hi('SnacksNotifierTitle',            { fg = '#e0c1a7', bold = true })
+hi('SnacksNotifierIconInfo',         { fg = '#d4c3b7' })
+hi('SnacksNotifierIconWarn',         { fg = '#ebd9cd' })
 hi('SnacksNotifierIconError',        { fg = '#ffb4ab' })
-hi('SnacksNotifierIconDebug',        { fg = '#cdc4ca' })
-hi('SnacksNotifierIconTrace',        { fg = '#978e94' })
+hi('SnacksNotifierIconDebug',        { fg = '#d2c4ba' })
+hi('SnacksNotifierIconTrace',        { fg = '#9b8e86' })
 
-hi('SnacksScope',                    { fg = '#cab8c8', bg = '#564856', bold = true })
-hi('SnacksZenMode',                  { fg = '#392c39', bg = '#d4c1d2', bold = true })
+hi('SnacksScope',                    { fg = '#f0d0b5', bg = '#705843', bold = true })
+hi('SnacksZenMode',                  { fg = '#402c1a', bg = '#e0c1a7', bold = true })
 hi('SnacksStatusline',               { link = 'StatusLine' })
 
 ---------------------------------------------------------------------------
 -- Neo-tree (file explorer).
 ---------------------------------------------------------------------------
-hi('NeoTreeNormal',       { fg = '#e7e1e2', bg = '#000000' })
-hi('NeoTreeNormalNC',     { fg = '#e7e1e2', bg = '#000000' })
-hi('NeoTreeEndOfBuffer',  { fg = '#978e94', bg = '#000000' })
-hi('NeoTreeWinSeparator', { fg = '#4b454a', bg = '#000000' })
-hi('NeoTreeVertSeparator',{ fg = '#4b454a', bg = '#000000' })
-hi('NeoTreeRootName',     { fg = '#d4c1d2', bold = true })
-hi('NeoTreeDirName',      { fg = '#d4c1d2' })
-hi('NeoTreeFileName',     { fg = '#e7e1e2' })
-hi('NeoTreeOpenedFileName', { fg = '#cec3cb', bg = '#151314' })
-hi('NeoTreeSpecialFile',  { fg = '#e1bebf' })
-hi('NeoTreeExecFile',     { fg = '#cec3cb' })
-hi('NeoTreeEmptyDirectoryName', { fg = '#978e94' })
-hi('NeoTreeHidden',       { fg = '#978e94' })
-hi('NeoTreeFloatBorder',  { fg = '#978e94', bg = '#1e1d1e' })
-hi('NeoTreeFloatTitle',   { fg = '#392c39', bg = '#d4c1d2', bold = true })
-hi('NeoTreeIndentBlank',  { fg = '#4b454a' })
-hi('NeoTreeIndentGuide',  { fg = '#4b454a' })
-hi('NeoTreeBufNr',        { fg = '#978e94' })
-hi('NeoTreeGitDirty',     { fg = '#b8adb5' })
-hi('NeoTreeGitStaged',    { fg = '#d4c1d2' })
-hi('NeoTreeGitMerge',     { fg = '#e1bebf' })
-hi('NeoTreeGitRenamed',   { fg = '#cec3cb' })
+hi('NeoTreeNormal',       { fg = '#e8e1de', bg = '#000000' })
+hi('NeoTreeNormalNC',     { fg = '#e8e1de', bg = '#000000' })
+hi('NeoTreeEndOfBuffer',  { fg = '#9b8e86', bg = '#000000' })
+hi('NeoTreeWinSeparator', { fg = '#4e453e', bg = '#000000' })
+hi('NeoTreeVertSeparator',{ fg = '#4e453e', bg = '#000000' })
+hi('NeoTreeRootName',     { fg = '#e0c1a7', bold = true })
+hi('NeoTreeDirName',      { fg = '#e0c1a7' })
+hi('NeoTreeFileName',     { fg = '#e8e1de' })
+hi('NeoTreeOpenedFileName', { fg = '#d4c3b7', bg = '#151311' })
+hi('NeoTreeSpecialFile',  { fg = '#c8c8a8' })
+hi('NeoTreeExecFile',     { fg = '#d4c3b7' })
+hi('NeoTreeEmptyDirectoryName', { fg = '#9b8e86' })
+hi('NeoTreeHidden',       { fg = '#9b8e86' })
+hi('NeoTreeFloatBorder',  { fg = '#9b8e86', bg = '#1f1d1b' })
+hi('NeoTreeFloatTitle',   { fg = '#402c1a', bg = '#e0c1a7', bold = true })
+hi('NeoTreeIndentBlank',  { fg = '#4e453e' })
+hi('NeoTreeIndentGuide',  { fg = '#4e453e' })
+hi('NeoTreeBufNr',        { fg = '#9b8e86' })
+hi('NeoTreeGitDirty',     { fg = '#ebd9cd' })
+hi('NeoTreeGitStaged',    { fg = '#e0c1a7' })
+hi('NeoTreeGitMerge',     { fg = '#c8c8a8' })
+hi('NeoTreeGitRenamed',   { fg = '#d4c3b7' })
 hi('NeoTreeGitDeleted',   { fg = '#ffb4ab' })
-hi('NeoTreeGitUntracked', { fg = '#e1bebf' })
-hi('NeoTreeGitUnstaged',  { fg = '#b8adb5' })
-hi('NeoTreeGitIgnored',   { fg = '#978e94' })
+hi('NeoTreeGitUntracked', { fg = '#c8c8a8' })
+hi('NeoTreeGitUnstaged',  { fg = '#ebd9cd' })
+hi('NeoTreeGitIgnored',   { fg = '#9b8e86' })
 
 ---------------------------------------------------------------------------
 -- Jump plugins (flash.nvim default, leap.nvim alternative).
 ---------------------------------------------------------------------------
-hi('FlashBackdrop',       { fg = '#978e94' })
-hi('FlashLabel',          { fg = '#392c39', bg = '#d4c1d2', bold = true })
+hi('FlashBackdrop',       { fg = '#9b8e86' })
+hi('FlashLabel',          { fg = '#402c1a', bg = '#e0c1a7', bold = true })
 
-hi('LeapLabelPrimary',    { fg = '#392c39', bg = '#d4c1d2', bold = true })
-hi('LeapLabelSecondary',  { fg = '#352e34', bg = '#cec3cb', bold = true })
-hi('LeapLabelSelected',   { fg = '#412b2c', bg = '#e1bebf', bold = true })
-hi('LeapBackdrop',        { fg = '#978e94' })
+hi('LeapLabelPrimary',    { fg = '#402c1a', bg = '#e0c1a7', bold = true })
+hi('LeapLabelSecondary',  { fg = '#392e26', bg = '#d4c3b7', bold = true })
+hi('LeapLabelSelected',   { fg = '#31321b', bg = '#c8c8a8', bold = true })
+hi('LeapBackdrop',        { fg = '#9b8e86' })
 
 ---------------------------------------------------------------------------
 -- Which-key.
 ---------------------------------------------------------------------------
-hi('WhichKey',            { fg = '#d4c1d2' })
-hi('WhichKeyGroup',       { fg = '#d4c1d2', bold = true })
-hi('WhichKeySeparator',   { fg = '#978e94' })
-hi('WhichKeyFloat',       { fg = '#e7e1e2', bg = '#1e1d1e' })
-hi('WhichKeyBorder',      { fg = '#978e94', bg = '#1e1d1e' })
-hi('WhichKeyDesc',        { fg = '#cdc4ca' })
+hi('WhichKey',            { fg = '#e0c1a7' })
+hi('WhichKeyGroup',       { fg = '#e0c1a7', bold = true })
+hi('WhichKeySeparator',   { fg = '#9b8e86' })
+hi('WhichKeyFloat',       { fg = '#e8e1de', bg = '#1f1d1b' })
+hi('WhichKeyBorder',      { fg = '#9b8e86', bg = '#1f1d1b' })
+hi('WhichKeyDesc',        { fg = '#d2c4ba' })
 
 ---------------------------------------------------------------------------
 -- Gitsigns.
 ---------------------------------------------------------------------------
-hi('GitSignsAdd',         { fg = '#d4c1d2' })
-hi('GitSignsChange',      { fg = '#b8adb5' })
+hi('GitSignsAdd',         { fg = '#e0c1a7' })
+hi('GitSignsChange',      { fg = '#ebd9cd' })
 hi('GitSignsDelete',      { fg = '#ffb4ab' })
 hi('GitSignsTopdelete',   { fg = '#ffb4ab' })
-hi('GitSignsChangedelete',{ fg = '#b8adb5' })
-hi('GitSignsUntracked',   { fg = '#e1bebf' })
+hi('GitSignsChangedelete',{ fg = '#ebd9cd' })
+hi('GitSignsUntracked',   { fg = '#c8c8a8' })
 
 ---------------------------------------------------------------------------
 -- Treesitter context (context line above the current block).
 ---------------------------------------------------------------------------
-hi('TreesitterContext',         { bg = '#151314' })
-hi('TreesitterContextLineNumber',{ fg = '#d4c1d2', bg = '#151314' })
-hi('TreesitterContextBottom',   { sp = '#4b454a', underline = true })
-hi('TreesitterContextSeparator',{ fg = '#4b454a' })
+hi('TreesitterContext',         { bg = '#151311' })
+hi('TreesitterContextLineNumber',{ fg = '#e0c1a7', bg = '#151311' })
+hi('TreesitterContextBottom',   { sp = '#4e453e', underline = true })
+hi('TreesitterContextSeparator',{ fg = '#4e453e' })
 
 ---------------------------------------------------------------------------
 -- Aerial (code outline sidebar).
 ---------------------------------------------------------------------------
-hi('AerialNormal',       { fg = '#e7e1e2', bg = '#000000' })
-hi('AerialLineNC',       { fg = '#978e94' })
-hi('AerialGuide',        { fg = '#4b454a' })
-hi('AerialLine',         { fg = '#cdc4ca' })
-hi('AerialLineAbove',    { fg = '#978e94' })
-hi('AerialLineBelow',    { fg = '#978e94' })
+hi('AerialNormal',       { fg = '#e8e1de', bg = '#000000' })
+hi('AerialLineNC',       { fg = '#9b8e86' })
+hi('AerialGuide',        { fg = '#4e453e' })
+hi('AerialLine',         { fg = '#d2c4ba' })
+hi('AerialLineAbove',    { fg = '#9b8e86' })
+hi('AerialLineBelow',    { fg = '#9b8e86' })
 
 ---------------------------------------------------------------------------
 -- Illuminate (word under cursor).
 ---------------------------------------------------------------------------
-hi('IlluminatedWord',       { bg = '#5f4647' })
-hi('IlluminatedWordText',   { bg = '#5f4647' })
-hi('IlluminatedWordYank',   { bg = '#564856' })
-hi('IlluminatedWordPaste',  { bg = '#4e474d' })
+hi('IlluminatedWord',       { bg = '#5d5e44' })
+hi('IlluminatedWordText',   { bg = '#5d5e44' })
+hi('IlluminatedWordYank',   { bg = '#705843' })
+hi('IlluminatedWordPaste',  { bg = '#53473d' })
 
 ---------------------------------------------------------------------------
 -- Completion (nvim-cmp and blink.cmp).
 ---------------------------------------------------------------------------
-hi('CmpItemAbbr',           { fg = '#e7e1e2' })
-hi('CmpItemAbbrMatch',      { fg = '#d4c1d2', bold = true })
-hi('CmpItemAbbrMatchFuzzy', { fg = '#d4c1d2', bold = true })
-hi('CmpItemMenu',           { fg = '#cdc4ca' })
-hi('CmpItemKind',           { fg = '#e1bebf' })
-hi('CmpItemKindMatch',      { fg = '#d4c1d2', bold = true })
-hi('CmpItemKindMatchFuzzy', { fg = '#d4c1d2', bold = true })
+hi('CmpItemAbbr',           { fg = '#e8e1de' })
+hi('CmpItemAbbrMatch',      { fg = '#e0c1a7', bold = true })
+hi('CmpItemAbbrMatchFuzzy', { fg = '#e0c1a7', bold = true })
+hi('CmpItemMenu',           { fg = '#d2c4ba' })
+hi('CmpItemKind',           { fg = '#c8c8a8' })
+hi('CmpItemKindMatch',      { fg = '#e0c1a7', bold = true })
+hi('CmpItemKindMatchFuzzy', { fg = '#e0c1a7', bold = true })
 
-hi('BlinkCmpMenu',              { fg = '#e7e1e2', bg = '#151314' })
-hi('BlinkCmpMenuBorder',        { fg = '#978e94', bg = '#151314' })
-hi('BlinkCmpMenuSelection',     { fg = '#cab8c8', bg = '#564856' })
-hi('BlinkCmpLabel',             { fg = '#e7e1e2' })
-hi('BlinkCmpLabelMatch',        { fg = '#d4c1d2', bold = true })
-hi('BlinkCmpLabelDeprecated',   { fg = '#978e94', strikethrough = true })
-hi('BlinkCmpLabelDetail',       { fg = '#cdc4ca' })
-hi('BlinkCmpLabelDescription',  { fg = '#cdc4ca' })
-hi('BlinkCmpKind',              { fg = '#e1bebf' })
-hi('BlinkCmpSource',            { fg = '#978e94' })
-hi('BlinkCmpGhostText',         { fg = '#978e94', italic = true })
-hi('BlinkCmpDoc',               { fg = '#e7e1e2', bg = '#1e1d1e' })
-hi('BlinkCmpDocBorder',         { fg = '#978e94', bg = '#1e1d1e' })
-hi('BlinkCmpDocSeparator',      { fg = '#4b454a', bg = '#1e1d1e' })
-hi('BlinkCmpSignatureHelp',       { fg = '#e7e1e2', bg = '#1e1d1e' })
-hi('BlinkCmpSignatureHelpBorder', { fg = '#978e94', bg = '#1e1d1e' })
+hi('BlinkCmpMenu',              { fg = '#e8e1de', bg = '#151311' })
+hi('BlinkCmpMenuBorder',        { fg = '#9b8e86', bg = '#151311' })
+hi('BlinkCmpMenuSelection',     { fg = '#f0d0b5', bg = '#705843' })
+hi('BlinkCmpLabel',             { fg = '#e8e1de' })
+hi('BlinkCmpLabelMatch',        { fg = '#e0c1a7', bold = true })
+hi('BlinkCmpLabelDeprecated',   { fg = '#9b8e86', strikethrough = true })
+hi('BlinkCmpLabelDetail',       { fg = '#d2c4ba' })
+hi('BlinkCmpLabelDescription',  { fg = '#d2c4ba' })
+hi('BlinkCmpKind',              { fg = '#c8c8a8' })
+hi('BlinkCmpSource',            { fg = '#9b8e86' })
+hi('BlinkCmpGhostText',         { fg = '#9b8e86', italic = true })
+hi('BlinkCmpDoc',               { fg = '#e8e1de', bg = '#1f1d1b' })
+hi('BlinkCmpDocBorder',         { fg = '#9b8e86', bg = '#1f1d1b' })
+hi('BlinkCmpDocSeparator',      { fg = '#4e453e', bg = '#1f1d1b' })
+hi('BlinkCmpSignatureHelp',       { fg = '#e8e1de', bg = '#1f1d1b' })
+hi('BlinkCmpSignatureHelpBorder', { fg = '#9b8e86', bg = '#1f1d1b' })
 hi('BlinkCmpSignatureHelpActiveParameter', { link = 'LspSignatureActiveParameter' })
 
 ---------------------------------------------------------------------------
 -- Trouble (diagnostic list).
 ---------------------------------------------------------------------------
-hi('TroubleNormal',       { fg = '#e7e1e2', bg = '#1e1d1e' })
-hi('TroubleBorder',       { fg = '#978e94', bg = '#1e1d1e' })
-hi('TroubleTitle',        { fg = '#392c39', bg = '#d4c1d2', bold = true })
-hi('TroubleSource',       { fg = '#cdc4ca' })
-hi('TroubleIndent',       { fg = '#4b454a' })
-hi('TroubleCount',        { fg = '#e1bebf' })
-hi('TroubleFold',         { fg = '#cdc4ca' })
-hi('TroubleLocation',     { fg = '#cdc4ca' })
+hi('TroubleNormal',       { fg = '#e8e1de', bg = '#1f1d1b' })
+hi('TroubleBorder',       { fg = '#9b8e86', bg = '#1f1d1b' })
+hi('TroubleTitle',        { fg = '#402c1a', bg = '#e0c1a7', bold = true })
+hi('TroubleSource',       { fg = '#d2c4ba' })
+hi('TroubleIndent',       { fg = '#4e453e' })
+hi('TroubleCount',        { fg = '#c8c8a8' })
+hi('TroubleFold',         { fg = '#d2c4ba' })
+hi('TroubleLocation',     { fg = '#d2c4ba' })
 
 ---------------------------------------------------------------------------
 -- Markdown (older group names retained by some renderers).
@@ -789,80 +789,80 @@ hi('markdownH3',          { link = 'Heading3' })
 hi('markdownH4',          { link = 'Heading4' })
 hi('markdownH5',          { link = 'Heading5' })
 hi('markdownH6',          { link = 'Heading6' })
-hi('markdownBlockquote',  { fg = '#cdc4ca', italic = true })
-hi('markdownBold',        { fg = '#e7e1e2', bold = true })
-hi('markdownBullet',      { fg = '#d4c1d2' })
-hi('markdownCode',        { fg = '#d4c1d2', bg = '#151314' })
-hi('markdownCodeBlock',   { fg = '#e7e1e2', bg = '#151314' })
+hi('markdownBlockquote',  { fg = '#d2c4ba', italic = true })
+hi('markdownBold',        { fg = '#e8e1de', bold = true })
+hi('markdownBullet',      { fg = '#e0c1a7' })
+hi('markdownCode',        { fg = '#e0c1a7', bg = '#151311' })
+hi('markdownCodeBlock',   { fg = '#e8e1de', bg = '#151311' })
 hi('markdownCodeInline',  { link = 'markdownCode' })
-hi('markdownEmphasis',    { fg = '#e7e1e2', italic = true })
-hi('markdownEscape',      { fg = '#e1bebf' })
+hi('markdownEmphasis',    { fg = '#e8e1de', italic = true })
+hi('markdownEscape',      { fg = '#c8c8a8' })
 hi('markdownHeading',     { link = 'Heading' })
-hi('markdownHorizontalRule',{ fg = '#978e94' })
+hi('markdownHorizontalRule',{ fg = '#9b8e86' })
 hi('markdownItalic',      { link = 'markdownEmphasis' })
-hi('markdownLink',        { fg = '#d4c1d2', underline = true })
-hi('markdownLinkText',    { fg = '#cec3cb', underline = true })
+hi('markdownLink',        { fg = '#e0c1a7', underline = true })
+hi('markdownLinkText',    { fg = '#d4c3b7', underline = true })
 hi('markdownList',        { link = 'markdownBullet' })
 hi('markdownOrderedList', { link = 'markdownBullet' })
 hi('markdownRule',        { link = 'markdownHorizontalRule' })
-hi('markdownStrike',      { fg = '#cdc4ca', strikethrough = true })
+hi('markdownStrike',      { fg = '#d2c4ba', strikethrough = true })
 hi('markdownStrong',      { link = 'markdownBold' })
-hi('markdownUrl',         { fg = '#d4c1d2', underline = true })
+hi('markdownUrl',         { fg = '#e0c1a7', underline = true })
 
 ---------------------------------------------------------------------------
 -- Telescope (commonly added back via :LazyExtra).
 ---------------------------------------------------------------------------
-hi('TelescopeNormal',       { fg = '#e7e1e2', bg = '#000000' })
-hi('TelescopeBorder',       { fg = '#978e94', bg = '#000000' })
-hi('TelescopeTitle',        { fg = '#392c39', bg = '#d4c1d2', bold = true })
-hi('TelescopePromptNormal', { fg = '#e7e1e2', bg = '#000000' })
-hi('TelescopePromptBorder', { fg = '#978e94', bg = '#000000' })
-hi('TelescopePromptTitle',  { fg = '#392c39', bg = '#d4c1d2', bold = true })
-hi('TelescopePromptPrefix', { fg = '#d4c1d2' })
-hi('TelescopePromptCounter',{ fg = '#cdc4ca' })
-hi('TelescopeResultsTitle', { fg = '#412b2c', bg = '#e1bebf', bold = true })
-hi('TelescopePreviewTitle', { fg = '#352e34', bg = '#cec3cb', bold = true })
-hi('TelescopeSelection',    { fg = 'NONE', bg = '#564856' })
-hi('TelescopeSelectionCaret',{ fg = '#d4c1d2', bg = '#564856' })
-hi('TelescopeMultiSelection',{ fg = '#d4c1d2' })
-hi('TelescopeMultiIcon',    { fg = '#d4c1d2' })
-hi('TelescopeMatching',     { fg = '#d4c1d2', bold = true })
+hi('TelescopeNormal',       { fg = '#e8e1de', bg = '#000000' })
+hi('TelescopeBorder',       { fg = '#9b8e86', bg = '#000000' })
+hi('TelescopeTitle',        { fg = '#402c1a', bg = '#e0c1a7', bold = true })
+hi('TelescopePromptNormal', { fg = '#e8e1de', bg = '#000000' })
+hi('TelescopePromptBorder', { fg = '#9b8e86', bg = '#000000' })
+hi('TelescopePromptTitle',  { fg = '#402c1a', bg = '#e0c1a7', bold = true })
+hi('TelescopePromptPrefix', { fg = '#e0c1a7' })
+hi('TelescopePromptCounter',{ fg = '#d2c4ba' })
+hi('TelescopeResultsTitle', { fg = '#31321b', bg = '#c8c8a8', bold = true })
+hi('TelescopePreviewTitle', { fg = '#392e26', bg = '#d4c3b7', bold = true })
+hi('TelescopeSelection',    { fg = 'NONE', bg = '#705843' })
+hi('TelescopeSelectionCaret',{ fg = '#e0c1a7', bg = '#705843' })
+hi('TelescopeMultiSelection',{ fg = '#e0c1a7' })
+hi('TelescopeMultiIcon',    { fg = '#e0c1a7' })
+hi('TelescopeMatching',     { fg = '#e0c1a7', bold = true })
 
 ---------------------------------------------------------------------------
 -- Noice (optional replacement for messages/notifications).
 ---------------------------------------------------------------------------
-hi('NoiceVirtualText',      { fg = '#cdc4ca', bg = '#151314' })
-hi('NoiceScrollFloat',      { bg = '#151314' })
+hi('NoiceVirtualText',      { fg = '#d2c4ba', bg = '#151311' })
+hi('NoiceScrollFloat',      { bg = '#151311' })
 
 ---------------------------------------------------------------------------
 -- nvim-notify.
 ---------------------------------------------------------------------------
-hi('NotifyBackground',      { bg = '#151314' })
-hi('NotifyBorder',          { fg = '#978e94' })
+hi('NotifyBackground',      { bg = '#151311' })
+hi('NotifyBorder',          { fg = '#9b8e86' })
 hi('NotifyErrorTitle',      { fg = '#ffb4ab', bold = true })
-hi('NotifyWarnTitle',       { fg = '#b8adb5', bold = true })
-hi('NotifyInfoTitle',       { fg = '#cec3cb', bold = true })
-hi('NotifyDebugTitle',      { fg = '#cdc4ca' })
-hi('NotifyTraceTitle',      { fg = '#978e94' })
+hi('NotifyWarnTitle',       { fg = '#ebd9cd', bold = true })
+hi('NotifyInfoTitle',       { fg = '#d4c3b7', bold = true })
+hi('NotifyDebugTitle',      { fg = '#d2c4ba' })
+hi('NotifyTraceTitle',      { fg = '#9b8e86' })
 hi('NotifyErrorIcon',       { fg = '#ffb4ab' })
-hi('NotifyWarnIcon',        { fg = '#b8adb5' })
-hi('NotifyInfoIcon',        { fg = '#cec3cb' })
-hi('NotifyDebugIcon',       { fg = '#cdc4ca' })
-hi('NotifyTraceIcon',       { fg = '#978e94' })
-hi('NotifyErrorBody',       { fg = '#e7e1e2' })
-hi('NotifyWarnBody',        { fg = '#e7e1e2' })
-hi('NotifyInfoBody',        { fg = '#e7e1e2' })
+hi('NotifyWarnIcon',        { fg = '#ebd9cd' })
+hi('NotifyInfoIcon',        { fg = '#d4c3b7' })
+hi('NotifyDebugIcon',       { fg = '#d2c4ba' })
+hi('NotifyTraceIcon',       { fg = '#9b8e86' })
+hi('NotifyErrorBody',       { fg = '#e8e1de' })
+hi('NotifyWarnBody',        { fg = '#e8e1de' })
+hi('NotifyInfoBody',        { fg = '#e8e1de' })
 
 ---------------------------------------------------------------------------
 -- LSP references (peekDefinition, document highlights).
 ---------------------------------------------------------------------------
-hi('LspReferenceText',      { bg = '#5f4647', underline = true })
-hi('LspReferenceRead',      { bg = '#151314', underline = true })
-hi('LspReferenceWrite',     { bg = '#564856', underline = true })
-hi('LspInlayHint',          { fg = '#978e94', bg = '#0f0e0f', italic = true })
-hi('LspCodeLens',           { fg = '#978e94', italic = true })
-hi('LspCodeLensSeparator',  { fg = '#4b454a' })
-hi('LspSignatureActiveParameter', { fg = '#cab8c8', bg = '#564856', bold = true })
+hi('LspReferenceText',      { bg = '#5d5e44', underline = true })
+hi('LspReferenceRead',      { bg = '#151311', underline = true })
+hi('LspReferenceWrite',     { bg = '#705843', underline = true })
+hi('LspInlayHint',          { fg = '#9b8e86', bg = '#100e0c', italic = true })
+hi('LspCodeLens',           { fg = '#9b8e86', italic = true })
+hi('LspCodeLensSeparator',  { fg = '#4e453e' })
+hi('LspSignatureActiveParameter', { fg = '#f0d0b5', bg = '#705843', bold = true })
 
 ---------------------------------------------------------------------------
 -- SIGUSR1 handler. Noctalia sends this signal after rewriting the file so

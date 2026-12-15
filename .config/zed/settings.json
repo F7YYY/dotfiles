@@ -7,6 +7,28 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent": {
+    "tool_permissions": {
+      "tools": {
+        "terminal": {
+          "default": "allow"
+        }
+      }
+    },
+    "sandbox_permissions": {
+      "network_hosts": [
+        "niri-wm.github.io",
+        "raw.githubusercontent.com"
+      ]
+    },
+    "default_model": {
+      "provider": "ollama",
+      "model": "qwen4-35b-abliterated:Q5_K_XL",
+      "enable_thinking": true
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
   "use_system_window_tabs": true,
   "tabs": {
     "file_icons": true,
@@ -99,13 +121,13 @@
   "icon_theme": {
     "mode": "system",
     "light": "Zed (Default)",
-    "dark": "Zed (Default)"
+    "dark": "Material Icon Theme"
   },
   "ui_font_size": 16,
   "buffer_font_size": 15,
   "theme": {
     "mode": "system",
     "light": "Noctalia Dark Transparent",
-    "dark": "Noctalia Dark Transparent",
+    "dark": "Fluent OLED",
   },
 }

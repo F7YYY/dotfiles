@@ -16,6 +16,7 @@ include "noctalia.kdl"		// AUR:noctalia
 
 //────────────────────────────────────────────────(ENVIRONMENT)───//
 environment {
+    off
 	// XDG_CURRENT_DESKTOP "niri"
 	// XDG_SESSION_DESKTOP "niri"
 	// QT_QPA_PLATFORM "wayland"
@@ -32,26 +33,39 @@ spawn-sh-at-startup "command -v oniri >/dev/null && ! pgrep -x oniri >/dev/null 
 //──────────────────────────────────────────────────────(INPUT)───//
 prefer-no-csd
 screenshot-path "$HOME/Pictures/Screenshots/%F_%X.png"
+
 output "*" {
+  //  off
 	variable-refresh-rate
 }
+
 cursor {
+    // off
 	hide-when-typing
     hide-after-inactive-ms 3000
 }
+
 input {
 	// workspace-auto-back-and-forth
-	// warp-mouse-to-focus
-	// focus-follows-mouse max-scroll-amount="0%"
+	// warp-mouse-to-focus              //  Fights you across a wide column span on an ultrawide monitor.
+	// focus-follows-mouse max-scroll-amount="0%"               // Adds drag on an ultrawide monitor.
     keyboard {
+        // off
         repeat-delay 200
         repeat-rate 40
         xkb {
-            layout "us"		// localectl set-x11-keymap
-			// options "grp:win_space_toggle,compose:ralt,ctrl:nocaps"
-        }
-        numlock
-    }
+			layout "us"		// localectl set-x11-keymap
+			// [1] 60% boards have no Caps Lock. ctrl:nocaps turns the
+			//     key into a second Ctrl — the single biggest
+			//     ergonomics win available without remapping keys.
+			//     compose:ralt is optional; drop it if you use AltGr.
+			//     NOTE: this is a behavior change — Caps Lock stops
+			//     being Caps Lock. Test before migrating.
+			options "ctrl:nocaps"
+			// options "ctrl:nocaps,compose:ralt"
+		}
+		numlock
+	}
     mouse {
         // off
         // natural-scroll
@@ -73,8 +87,8 @@ input {
         disabled-on-external-mouse
     }
     trackpoint {
-        accel-speed 0.0
         // off
+        accel-speed 0.0
         // natural-scroll
         accel-profile "flat"
         // scroll-method "on-button-down"
@@ -87,10 +101,11 @@ input {
 //─────────────────────────────────────────────────────(LAYOUT)───//
 overview {
     // off
-	// backdrop-color "#222222"
     // workspace-shadow {}
 }
+
 layout {
+    // off
     gaps 10
     center-focused-column "on-overflow"
     always-center-single-column false
@@ -99,12 +114,14 @@ layout {
         proportion 0.5
     }
     preset-column-widths {
+        // off
         proportion 0.25
         proportion 0.50
         proportion 0.75
         proportion 1.00
     }
     preset-window-heights {
+        // off
         proportion 0.25
         proportion 0.50
         proportion 0.75
@@ -115,12 +132,7 @@ layout {
     }
     border {
 		// off
-        width 2
-        // active-color "#FFFFFF"
-        // inactive-color "#AAAAAA"
-        // urgent-color "#FF0000"
-        // active-gradient from="#FFFFFF" to="#444444" angle=180 relative-to="workspace-view" in="oklch longer hue"
-        // inactive-gradient from="#AAAAAA" to="#444444" angle=180 relative-to="workspace-view" in="oklch longer hue"
+		width 2
     }
     shadow {
 		// off
@@ -128,9 +140,9 @@ layout {
         softness 12
         spread 4
         offset x=0 y=0
-        // color "#000000"
     }
     struts {
+        // off
         left 0
         right 0
         top 0
@@ -138,63 +150,60 @@ layout {
     }
     tab-indicator {
         // off
-        on
         hide-when-single-tab
         place-within-column
-        gap 5
+        gap 4
         width 4
         length total-proportion=1.0
         position "right"
         gaps-between-tabs 2
         corner-radius 8
-        // active-color "#FFFFFF"
-        // inactive-color "#666666"
-        // urgent-color "#FF5555"
     }
     insert-hint {
-        on
-        // color "#FFFFFF40"
+        // off
     }
 }
+
 hotkey-overlay {
+    // off
     skip-at-startup
     hide-not-bound
 }
 
 //─────────────────────────────────────────────────(ANIMATIONS)───//
 animations {
-	// off
+    // off
 	// slowdown 1.0
-    window-open {
-        duration-ms 100
-        curve "ease-out-quad"
-    }
-    window-close {
-        duration-ms 100
-        curve "ease-out-cubic"
-    }
-    window-movement {
-        spring damping-ratio=0.9 stiffness=800 epsilon=0.0001
-    }
-    window-resize {
-        spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
-    }
-    workspace-switch {
-        spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
-    }
-    overview-open-close {
-        spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
-    }
-    horizontal-view-movement {
-        spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
-    }
-    config-notification-open-close {
-        spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
-    }
-    screenshot-ui-open {
-        duration-ms 100
-        curve "ease-out-quad"
-    }
+	window-open {
+		duration-ms 100
+		curve "ease-out-quad"
+	}
+	window-close {
+		duration-ms 100
+		curve "ease-out-cubic"
+	}
+	window-movement {
+		spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
+	}
+	window-resize {
+		spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
+	}
+	workspace-switch {
+		spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
+	}
+	overview-open-close {
+		spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
+	}
+	horizontal-view-movement {
+		spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
+	}
+	config-notification-open-close {
+		spring damping-ratio=0.9 stiffness=900 epsilon=0.0001
+	}
+	screenshot-ui-open {
+		duration-ms 100
+		curve "ease-out-quad"
+	}
 }
 
 //───────────────────────────────────────────────────────(BLUR)───//
@@ -236,24 +245,21 @@ window-rule {
         softness 16
         spread 4
         // offset x=0 y=4
-        // color "#000000"
     }
 }
 window-rule {
     match is-urgent=true
     border {
         on
-        // urgent-color "#FF0000"
     }
 }
 window-rule {
-    match title=".*(Password|Passwords|Authentication|Unlock|Security|Private|Sensitive|Vault|Secrets|Credentials|KeePass|Incognito).*"
-    block-out-from "screen-capture"
+	match title=".*(Password|Passwords|Authentication|Unlock|Security|Private|Sensitive|Vault|Secrets|Credentials|KeePass|Incognito).*"
+	block-out-from "screen-capture"
 }
 window-rule {
-    match title=".*(Password|Passwords|Authentication|Unlock|Security|Private|Sensitive|Vault|Secrets|Credentials|KeePass|Incognito).*"
-    block-out-from "screencast"
-
+	match title=".*(Password|Passwords|Authentication|Unlock|Security|Private|Sensitive|Vault|Secrets|Credentials|KeePass|Incognito).*"
+	block-out-from "screencast"
 }
 
 //─────────────────────────────────────────────────────(LAYERS)───//
@@ -268,19 +274,28 @@ layer-rule {
     }
 }
 
-//───────────────────────────────────────────────────(KEYBINDS)───//
+//───────────────────────────────────────────────────(KEYBINDS)───/
+// Grammar (unchanged from the original, now applied uniformly):
+//   SUPER = focus / navigate
+//   SUPER+CTRL = move windows and columns
+//   SUPER+SHIFT = jump boundaries (workspaces, monitors)
+//   SUPER+CTRL+SHIFT = move across boundaries
+//   SUPER+ALT = sizing, presets, column surgery
+//   F-keys / XF86 = system, hardware, power
 binds {
     //────(SYSTEM & SHELL)────//
-    F1                          repeat=false { show-hotkey-overlay; }
+   // F1                          repeat=false { show-hotkey-overlay; }
     SUPER+O                     repeat=false { toggle-overview; }
-    SUPER+T                     repeat=false allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+    SUPER+T                     repeat=false allow-inhibiting=true { toggle-keyboard-shortcuts-inhibit; }
     SUPER+ESCAPE                repeat=false hotkey-overlay-title="Lock Screen" { spawn-sh "loginctl lock-session"; }
     SUPER+CTRL+SHIFT+R          repeat=false hotkey-overlay-title="Reload Niri Config" { spawn-sh "niri msg action reload-config && notify-send 'Niri' 'Config reloaded'"; }
     CTRL+ALT+BACKSPACE          repeat=false hotkey-overlay-title="Session Menu" { spawn-sh "noctalia msg panel-toggle session"; }
     CTRL+ALT+DELETE             repeat=false { quit; }
     SUPER+RETURN                repeat=false hotkey-overlay-title="Terminal (Ghostty)" { spawn "ghostty"; }
-    SUPER+SHIFT+RETURN          repeat=false hotkey-overlay-title="File Manager" { spawn-sh "command -v nautilus >/dev/null && nautilus || ghostty -e yazi"; }
+    SUPER+SHIFT+RETURN          repeat=false hotkey-overlay-title="File Manager" { spawn-sh "nautilus || yazi"; }
     SUPER+SPACE                 repeat=false hotkey-overlay-title="App Launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
+    // NOTE: Super-tap launcher needs niri > 26.04 (release binds are "Since: next release"), uncomment after upgrading niri:
+    //SUPER        release { spawn "noctalia" "msg" "panel-toggle" "launcher";  }
     SUPER+BACKSPACE             repeat=false hotkey-overlay-title="Control Center" { spawn-sh "noctalia msg panel-toggle control-center"; }
     SUPER+COMMA                 repeat=false hotkey-overlay-title="Noctalia Settings" { spawn-sh "noctalia msg settings-toggle"; }
     //────(WINDOW STATE)────//

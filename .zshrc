@@ -243,3 +243,5 @@ ZSH_CACHE_DIR=$HOME/.cache/oh-my-zsh
 export PATH="$PATH:/home/snakeye/.lmstudio/bin"
 # End of LM Studio CLI section
 
+
+export PATH="/home/snakeye/.local/bin:$PATH"
