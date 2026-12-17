@@ -42,16 +42,16 @@
 | BOOT MANAGER | *[systemd-boot]* | *[booster] + [booster-um]* |
 | DISPLAY MANAGER | *[noctalia-greeter]* | *[noctalia]* |
 | DE / WM | *[niri]* | *[oniri] \| [xdg-utils]* |
-| DESKTOP SHELL | *[noctalia] \| [zsh] \| [bash] \| [git]* | *[starship] \| [oh-my-zsh] \| [oh-my-bash] \| [oh-my-git] \| [yadm]*  |
+| DESKTOP SHELL | *[noctalia] \| [zsh] \| [bash] \| [git]* | *[starship] \| [oh-my-zsh] \| [oh-my-bash] \| [oh-my-git] \| [yadm] \| Plugins* |
 | QT | *[qt6ct] \| [qt5ct]* | *[qt6gtk2] \| [qt5gtk2]* |
 | GTK | *[nwg-displays] \| [nwg-look]* | *[flat-remix-gtk] \| [flat-remix] \| [blackarch-config-cursor]* |
 | AUDIO | *[pipewire-control-center]* | *[pipewire] \| [wireplumber]* |
-| PACKAGE MANAGER   | *[pacman] \| [flatpak]* | *[paru] \| [gnome-software]* |
+| PACKAGE MANAGER   | *[pacman] \| [flatpak]* | *[paru] \| [cachyos-packageinstaller]* |
 | FONT | *[sony-sketch-ef-font] \| [otf-nothing-font-git]* | - |
 | TERMINAL | *[ghostty]* | - |
-| FILE MANAGER | *[yazi] \| [nautilus]* | *[zed] \| [neovim] \| [gvim]* |
-| MEDIA | *[obs-studio] \| [recway] \| [flameshot]* | *[imv] \| [mpv] \| [cava] \| [playerctl] \| [brightnessctl]* |
-| LLM | *[lmstudio-bin]* | *[ollama-cuda] \| [huggingface]* |
+| FILE MANAGER | *[yazi] \| [nautilus]* | *[zed] \| [neovim]* |
+| MEDIA | *[obs-studio] \| [LightPlayer]* | *[imv] \| [mpv] \| [cava] \| [playerctl] \| [brightnessctl]* |
+| LLM | *[ollama]* | *[ollama-cuda] \| [huggingface]* |
 </div>
 
 <!-- ======================================================================= -->
@@ -122,7 +122,7 @@
 
 <!-- Packages & Apps -->
 [pacman]: https://gitlab.archlinux.org/pacman/pacman
-[gnome-software]: https://github.com/GNOME/gnome-software
+[cachyos-packageinstaller]: https://github.com/cachyos/packageinstaller
 [flatpak]: https://github.com/flatpak/flatpak
 [paru]: https://github.com/morganamilo/paru
 [sony-sketch-ef-font]: https://aur.archlinux.org/packages/sony-sketch-ef-font
@@ -133,12 +133,10 @@
 [zed]: https://github.com/zed-industries/zed
 [obs-studio]: https://github.com/obsproject/obs-studio
 [neovim]: https://github.com/neovim
-[gvim]: https://github.com/neovim
-[recway]: https://github.com/nabiko02/recway
-[flameshot]: https://github.com/flameshot-org/flameshot
+[LightPlayer]: https://github.com/hjc4869/LightPlayer
 [imv]: https://git.sr.ht/~exec64/imv
 [mpv]: https://github.com/mpv-player/mpv
 [cava]: https://github.com/karlstav/cava
-[lmstudio-bin]: https://github.com/lmstudio-ai/lms
+[ollama]: https://github.com/ollama/ollama
 [ollama-cuda]: https://github.com/ollama/ollama
 [huggingface]: https://github.com/huggingface/huggingface_hub

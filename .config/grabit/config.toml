@@ -1,0 +1,56 @@
+also_save = true
+default_action = "copy"
+notifications = true
+save_state = true
+save_dir = "~/Pictures/Screenshots/"
+filename_preset = "date"
+format = "png"
+
+[log]
+enabled = true
+
+[capture]
+hdr = true
+
+[png]
+level = "0"
+
+[jpeg]
+quality = "100"
+
+[webp]
+lossless = true
+quality = "100"
+
+[region]
+window_borders = true
+snap_animation = true
+confirm = true
+show_coords = false
+
+[edit]
+always = true
+instant_capture = true
+start_with_tool = false
+toolbar_placement = "attach"
+
+[recording]
+fps = "120"
+crf = "0"
+preset = "ultrafast"
+tray = false
+
+[plugins]
+confirm_remove = false
+
+[translate]
+backend = "trans"
+
+[preview]
+enabled = false
+
+[text_card]
+position = "top-center"
+
+[tray]
+icon = "flameshot"

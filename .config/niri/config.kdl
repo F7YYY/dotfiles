@@ -225,10 +225,12 @@ window-rule {
         xray true
     }
 }
+
 window-rule {
     match title="^(Open|Save|Save As|File Upload|File Chooser|Select|Preferences|Settings|Properties|Print|Authentication Required|Confirm|Confirmation|Warning|Error)$"
     open-floating true
 }
+
 window-rule {
     match title="^(Picture-in-Picture|Picture in Picture)$"
     open-floating true
@@ -236,6 +238,7 @@ window-rule {
     // default-window-height { fixed 270; }
     // default-floating-position x=24 y=24 relative-to="bottom-right"
 }
+
 window-rule {
     match is-floating=true
     geometry-corner-radius 10
@@ -247,16 +250,19 @@ window-rule {
         // offset x=0 y=4
     }
 }
+
 window-rule {
     match is-urgent=true
     border {
         on
     }
 }
+
 window-rule {
 	match title=".*(Password|Passwords|Authentication|Unlock|Security|Private|Sensitive|Vault|Secrets|Credentials|KeePass|Incognito).*"
 	block-out-from "screen-capture"
 }
+
 window-rule {
 	match title=".*(Password|Passwords|Authentication|Unlock|Security|Private|Sensitive|Vault|Secrets|Credentials|KeePass|Incognito).*"
 	block-out-from "screencast"
@@ -267,6 +273,7 @@ layer-rule {
     match namespace="^noctalia-.*"
     place-within-backdrop true
 }
+
 layer-rule {
     match namespace="^noctalia-(background|launcher-overlay|dock|overview|wallpaper)-.*$"
     background-effect {
@@ -275,7 +282,6 @@ layer-rule {
 }
 
 //───────────────────────────────────────────────────(KEYBINDS)───/
-// Grammar (unchanged from the original, now applied uniformly):
 //   SUPER = focus / navigate
 //   SUPER+CTRL = move windows and columns
 //   SUPER+SHIFT = jump boundaries (workspaces, monitors)
