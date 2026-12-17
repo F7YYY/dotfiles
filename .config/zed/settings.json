@@ -26,7 +26,7 @@
     },
     "default_model": {
       "provider": "ollama",
-      "model": "hf.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF:UD-Q6_K_XL",
+      "model": "hf.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF:UD-Q8_K_XL",
       "enable_thinking": true
     },
     "favorite_models": [],
